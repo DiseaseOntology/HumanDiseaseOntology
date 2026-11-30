@@ -2,7 +2,7 @@
   "graphs" : [ {
     "id" : "http://purl.obolibrary.org/obo/doid/subsets/DO_rare_slim.json",
     "meta" : {
-      "version" : "http://purl.obolibrary.org/obo/doid/releases/2026-10-29/subsets/DO_rare_slim.json"
+      "version" : "http://purl.obolibrary.org/obo/doid/releases/2026-11-30/subsets/DO_rare_slim.json"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/DOID_0040093",
@@ -5832,8 +5832,8 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A macular degeneration that it is characterized by the disruption of cells in a small area near the center of the retina, the macula and may cause progressive vision loss.",
-          "xrefs" : [ "url:http://en.wikipedia.org/wiki/Vitelliform_macular_dystrophy", "url:http://ghr.nlm.nih.gov/condition/vitelliform-macular-dystrophy" ],
+          "val" : "A macular degeneration characterized by round yellow deposits, usually at the center of the macula and containing lipofuscin, and variable, progressive, central vision loss.",
+          "xrefs" : [ "url:http://en.wikipedia.org/wiki/Vitelliform_macular_dystrophy", "url:https://medlineplus.gov/genetics/condition/vitelliform-macular-dystrophy/", "url:https://pubmed.ncbi.nlm.nih.gov/23993198/" ],
           "meta" : {
             "basicPropertyValues" : [ {
               "pred" : "http://purl.org/dc/elements/1.1/type",
@@ -5841,47 +5841,52 @@
             }, {
               "pred" : "http://purl.org/dc/elements/1.1/type",
               "val" : "http://purl.obolibrary.org/obo/ECO_0007638"
+            }, {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
             } ]
           }
         },
-        "comments" : [ "Xref MGI. OMIM mapping confirmed by DO. [SN]." ],
         "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
         "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
           "pred" : "hasExactSynonym",
-          "val" : "Best disease"
-        }, {
-          "pred" : "hasExactSynonym",
-          "val" : "Best macular dystrophy"
-        }, {
-          "pred" : "hasExactSynonym",
-          "val" : "juvenile-onset vitelliform macular dystrophy"
+          "val" : "VMD"
         } ],
         "xrefs" : [ {
-          "val" : "GARD:10120"
-        }, {
-          "val" : "GARD:182"
+          "val" : "GARD:0022762"
         }, {
           "val" : "ICD10CM:H35.5"
         }, {
           "val" : "MESH:D057826"
         }, {
-          "val" : "MIM:153700"
+          "val" : "MIM:PS153840"
         }, {
-          "val" : "MIM:153840"
+          "val" : "NCI:C118788"
         }, {
-          "val" : "MIM:608161"
-        }, {
-          "val" : "MIM:616151"
-        }, {
-          "val" : "MIM:616152"
-        }, {
-          "val" : "ORDO:1243"
-        }, {
-          "val" : "ORDO:99000"
+          "val" : "UMLS_CUI:C0339510"
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
           "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
+          "val" : "ICD10CM:H35.5"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0022762"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MESH:D057826"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:PS153840"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "NCI:C118788"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C0339510"
         } ]
       }
     }, {
@@ -37911,22 +37916,44 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/DOID_0070339",
-      "lbl" : "cerebellar hyplasia/atrophy, epilepsy, and global developmental delay",
+      "lbl" : "cerebellar hypoplasia/atrophy, epilepsy, and global developmental delay",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus.",
-          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/31785787/" ]
+          "val" : "An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia and developmental delay with subsequent impaired intellectual development and severe speech delay, delayed walking, epilepsy that is usually controlled by medication, and cerebellar hypoplasia or atrophy that has_material_basis_in homozygous or compound heterozygous mutation in the OXR1 gene on chromosome 8q23.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/31785787/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "CHEGDD"
+        } ],
         "xrefs" : [ {
+          "val" : "ICD10CM:Q04.3"
+        }, {
           "val" : "MIM:213000"
         }, {
-          "val" : "ORDO:2246"
+          "val" : "UMLS_CUI:C5231391"
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
           "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
+          "val" : "ICD10CM:Q04.3"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:213000"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5231391"
         } ]
       }
     }, {
@@ -48686,6 +48713,688 @@
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
           "val" : "UMLS_CUI:C5975380"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070855",
+      "lbl" : "cerebellar hypoplasia-tapetoretinal degeneration syndrome",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/1622524/", "url:https://pubmed.ncbi.nlm.nih.gov/2768782/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "comments" : [ "This disease has NOT been associated with the OXR1 gene and is not the same as DOID:0070339." ],
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "xrefs" : [ {
+          "val" : "GARD:0001196"
+        }, {
+          "val" : "ORDO:2246"
+        }, {
+          "val" : "SNOMEDCT_US_2026_09_01:715436007"
+        }, {
+          "val" : "UMLS_CUI:C4275139"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
+          "val" : "ICD10CM:Q04.3"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0001196"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ORDO:2246"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C4275139"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070856",
+      "lbl" : "vitelliform macular dystrophy 1",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A vitelliform macular dystrophy characterized by autosomal dominant inheritance and potentially normal electrooculography, even when severe loss of vision is present, but reliably identifiable macular dystrophy using fluorescein angiography that is not a result from mutation in the BEST1, PHRP2, IMPG1, or IMPG2 genes.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/23993198/", "url:https://pubmed.ncbi.nlm.nih.gov/9246008/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "pred" : "hasBroadSynonym",
+          "val" : "atypical vitelliform macular dystrophy"
+        }, {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "VMD1"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0010120"
+        }, {
+          "val" : "MIM:153840"
+        }, {
+          "val" : "UMLS_CUI:C4551953"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
+          "val" : "MESH:C537832"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
+          "val" : "UMLS_CUI:C1835178"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0010120"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:153840"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C4551953"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070857",
+      "lbl" : "vitelliform macular dystrophy 2",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A vitelliform macular dystrophy that has_material_basis_in heterozygous mutation in the BEST1 gene, encoding bestrophin 1, on chromosome 11q12.",
+          "xrefs" : [ "url:https://eyewiki.org/Best_Disease_and_Bestrophinopathies", "url:https://ncbi.nlm.nih.gov/books/NBK1167/", "url:https://pubmed.ncbi.nlm.nih.gov/1302019/", "url:https://pubmed.ncbi.nlm.nih.gov/2126969" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007637"
+            }, {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            }, {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007646"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "BVMD"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "Best disease"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "Best macular dystrophy"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "Best vitelliform macular dystrophy"
+        }, {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "VMD2"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "early-onset vitelliform macular dystrophy"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "juvenile-onset vitelliform macular dystrophy"
+        }, {
+          "pred" : "hasNarrowSynonym",
+          "val" : "multifocal Best vitelliform macular dystrophy"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0000182"
+        }, {
+          "val" : "MIM:153700"
+        }, {
+          "val" : "ORDO:1243"
+        }, {
+          "val" : "SNOMEDCT_US_2026_09_01:763387005"
+        }, {
+          "val" : "UMLS_CUI:C2745945"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0000182"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:153700"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ORDO:1243"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C2745945"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070858",
+      "lbl" : "vitelliform macular dystrophy 3",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A vitelliform macular dystrophy characterized by a solitary, oval, slightly elevated yellowish subretinal lesion of the fovea that has_material_basis_in heterozygous mutation in the PRPH2 gene on chromosome 6p21.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/11583679/", "url:https://pubmed.ncbi.nlm.nih.gov/21269699/", "url:https://pubmed.ncbi.nlm.nih.gov/9338584/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "VMD3"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0025431"
+        }, {
+          "val" : "MIM:608161"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0025431"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:608161"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070859",
+      "lbl" : "vitelliform macular dystrophy 4",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, small satellite drusen-like lesions in the foveal area, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculography that has_material_basis_in heterozygous, homozygous, or compound heterozygous mutation in the IMPG1 gene on chromosome 6q14.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/23993198/", "url:https://pubmed.ncbi.nlm.nih.gov/25085631/", "url:https://pubmed.ncbi.nlm.nih.gov/28644393/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "VMD4"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0016064"
+        }, {
+          "val" : "MIM:616151"
+        }, {
+          "val" : "UMLS_CUI:C4015342"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0016064"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:616151"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C4015342"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070860",
+      "lbl" : "vitelliform macular dystrophy 5",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculopathy that has_material_basis_in heterozygous mutation in the IMPG2 gene on chromosome 3q12.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/25085631", "url:https://pubmed.ncbi.nlm.nih.gov/28644393/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "VMD5"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0016065"
+        }, {
+          "val" : "MIM:616152"
+        }, {
+          "val" : "UMLS_CUI:C4015343"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0016065"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:616152"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C4015343"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070861",
+      "lbl" : "Mitchell-Riley syndrome",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A syndrome characterized by neonatal diabetes, pancreatic hypoplasia, intestinal atresia, and gallbladder aplasia or hypoplasia that has_material_basis_in homozygous or compound heterozygous mutation in the RFX6 gene on chromosome 6q22.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/15592663/", "url:https://pubmed.ncbi.nlm.nih.gov/20148032/", "url:https://pubmed.ncbi.nlm.nih.gov/26264437/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "MTCHRS"
+        }, {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasRelatedSynonym",
+          "val" : "MRS"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0005237"
+        }, {
+          "val" : "MIM:615710"
+        }, {
+          "val" : "ORDO:293864"
+        }, {
+          "val" : "SNOMEDCT_US_2026_09_01:773673002"
+        }, {
+          "val" : "UMLS_CUI:C2748662"
+        }, {
+          "val" : "UMLS_CUI:C4751130"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0005237"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:615710"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ORDO:293864"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C2748662"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C4751130"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070862",
+      "lbl" : "congenital neuromuscular disorder with dysmorphic facies",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A syndrome characterized by impaired skeletal muscle development, usually resulting in hypotonia and secondary joint contractures, dysmorphic facial features and additional variable features including motor delay, speech delay, microcephaly, and impaired intellectual development that has_material_basis_in homozygous mutation in the FILIP1 gene on chromosome 6q14.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/36943452/", "url:https://pubmed.ncbi.nlm.nih.gov/37163662/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "NMDF"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0027012"
+        }, {
+          "val" : "MIM:620775"
+        }, {
+          "val" : "UMLS_CUI:C5935643"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0027012"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:620775"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5935643"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070863",
+      "lbl" : "El Hayek-Chahrour neurodevelopmental syndrome",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An autosomal recessive intellectual developmental disorder characterized by absent speech, impaired intellectual development, and autism that has_material_basis_in homozygous mutation in the KDM5A gene on chromosome 12p13.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/33350388/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "NEDEHC"
+        } ],
+        "xrefs" : [ {
+          "val" : "MIM:620820"
+        }, {
+          "val" : "UMLS_CUI:C5935620"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:620820"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5935620"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070864",
+      "lbl" : "acute transient encephalopathy",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A nervous system disease characterized by episodes of neurologic dysfunction following treatment with specific medications or onset of acute illness that has_material_basis_in compound heterozygous mutation in the ABCB1 gene on chromosome 7q21.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/32627353/", "url:https://pubmed.ncbi.nlm.nih.gov/32813957/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "ENPAT"
+        } ],
+        "xrefs" : [ {
+          "val" : "MIM:620950"
+        }, {
+          "val" : "UMLS_CUI:C5975397"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:620950"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5975397"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070865",
+      "lbl" : "immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An immune system disease characterized by highly variable immunologic features with onset ranging from infancy to adulthood that has_material_basis_in homozygous mutation in the IRAK2 gene on chromosome 3p25.3.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/42168171/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "IDAAI"
+        } ],
+        "xrefs" : [ {
+          "val" : "MIM:621671"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:621671"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070866",
+      "lbl" : "intellectual developmental disorder with polymicrogyria and seizures",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An autosomal dominant intellectual developmental disorder characterized by developmental delay of varying severity, mildly impaired intellectual development, seizures, and polymicrogyria on brain imaging that has_material_basis_in heterozygous mutation in the TCP1 gene on chromosome 6q25.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/39480921/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "comments" : [ "Additional individuals with heterozygous variants in the TCP1 gene did not consistently show these features, suggesting a wide phenotypic range or variable penetrance." ],
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "IDDPMGS"
+        } ],
+        "xrefs" : [ {
+          "val" : "MIM:621021"
+        }, {
+          "val" : "UMLS_CUI:C5975535"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:621021"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5975535"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070867",
+      "lbl" : "Jeffries-Lakhani neurodevelopmental syndrome",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia, early-onset seizures, and global developmental delay with motor delay, speech delay, and impaired intellectual development that has_material_basis_in homozygous or compound heterozygous mutations in the CRELD1 gene on chromosome 3p25.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/37947183/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "JELANS"
+        } ],
+        "xrefs" : [ {
+          "val" : "MIM:620771"
+        }, {
+          "val" : "UMLS_CUI:C5935596"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:620771"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5935596"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070869",
+      "lbl" : "Lemire-Marshall-Drivas-Chitayat syndrome",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A syndrome characterized by variable clinical features of ventriculomegaly/hydrocephalus, midline brain anomalies, midline cleft lip/palate, cryptophthalmos/anophthalmia, postaxial polydactyly, and a wide first-toe gap that has_material_basis_in homozygous or compound heterozygous mutation in the CDK20 gene on chromosome 9q22.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/42409022/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "LMDCS"
+        } ],
+        "xrefs" : [ {
+          "val" : "MIM:621676"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:621676"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070870",
+      "lbl" : "macular dystrophy with or without cone dysfunction",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A macular degeneration characterized by progressive reduced visual acuity and macular atrophy involving the fovea that has_material_basis_in homozygous mutation in the SAMD7 gene on chromosome 3q26.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/38272031/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "MDCD"
+        } ],
+        "xrefs" : [ {
+          "val" : "GARD:0027008"
+        }, {
+          "val" : "MIM:620762"
+        }, {
+          "val" : "UMLS_CUI:C5935594"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0027008"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:620762"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5935594"
+        } ]
+      }
+    }, {
+      "id" : "http://purl.obolibrary.org/obo/DOID_0070871",
+      "lbl" : "MAGIS syndrome",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A syndrome characterized by a highly variable phenotype, even among those with the same mutation, with onset of the most prominent features between birth and early childhood and including poor overall growth, short stature, recurrent infections due to immunodeficiency, immune dysregulation with autoimmune features, variable neurodevelopmental delay, dysmorphic facial features, skeletal abnormalities such as scoliosis, and structural midline brain defects that has_material_basis_in heterozygous mutation in the GNAI2 gene on chromosome 3p21.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/39298586/", "url:https://pubmed.ncbi.nlm.nih.gov/40926810/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
+        },
+        "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_rare_slim" ],
+        "synonyms" : [ {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "MAGIS"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "midline malformations of the brain, anterior hypopituitarism, growth retardation, immunodeficiency/immunodysregulation, skeletal abnormalities syndrome"
+        } ],
+        "xrefs" : [ {
+          "val" : "MIM:621707"
+        } ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
+          "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MIM:621707"
         } ]
       }
     }, {
@@ -90360,7 +91069,7 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/DOID_0111625",
-      "lbl" : "ventriculomegaly - cystic kidney disease",
+      "lbl" : "ventriculomegaly with cystic kidney disease",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
@@ -90386,7 +91095,7 @@
           "val" : "cystic kidney disease with ventriculomegaly"
         }, {
           "pred" : "hasExactSynonym",
-          "val" : "ventriculomegaly with cystic kidney disease"
+          "val" : "ventriculomegaly-cystic kidney disease"
         } ],
         "xrefs" : [ {
           "val" : "MESH:C565657"
@@ -105268,23 +105977,7 @@
         }, {
           "val" : "MESH:D002446"
         }, {
-          "val" : "MIM:607202"
-        }, {
-          "val" : "MIM:609754"
-        }, {
-          "val" : "MIM:611598"
-        }, {
-          "val" : "MIM:612005"
-        }, {
-          "val" : "MIM:612006"
-        }, {
-          "val" : "MIM:612007"
-        }, {
-          "val" : "MIM:612008"
-        }, {
-          "val" : "MIM:612009"
-        }, {
-          "val" : "MIM:612011"
+          "val" : "MIM:PS212750"
         }, {
           "val" : "NCI:C26714"
         }, {
@@ -117751,17 +118444,7 @@
         }, {
           "val" : "MESH:D017545"
         }, {
-          "val" : "MIM:132900"
-        }, {
-          "val" : "MIM:607086"
-        }, {
-          "val" : "MIM:607087"
-        }, {
-          "val" : "MIM:611788"
-        }, {
-          "val" : "MIM:613780"
-        }, {
-          "val" : "MIM:615436"
+          "val" : "MIM:PS607086"
         }, {
           "val" : "NCI:C27001"
         }, {
@@ -131489,6 +132172,10 @@
           "pred" : "hasExactSynonym",
           "val" : "Keratosis palmaris et plantaris"
         }, {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "PPK"
+        }, {
           "pred" : "hasExactSynonym",
           "val" : "Palmoplantar Keratoderma"
         }, {
@@ -133449,6 +134136,9 @@
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
           "val" : "UMLS_CUI:C0009405"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C4552100"
         } ]
       }
     }, {
@@ -151352,6 +152042,10 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/DOID_700"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070339",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0060308"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/DOID_0070342",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/DOID_9273"
@@ -152011,6 +152705,42 @@
       "sub" : "http://purl.obolibrary.org/obo/DOID_0070841",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/DOID_0060894"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070856",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0050661"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070857",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0050661"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070858",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0050661"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070859",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0050661"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070860",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0050661"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070863",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0060308"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070866",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0060307"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070867",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_0060308"
+    }, {
+      "sub" : "http://purl.obolibrary.org/obo/DOID_0070870",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/DOID_4448"
     }, {
       "sub" : "http://purl.obolibrary.org/obo/DOID_0080016",
       "pred" : "is_a",

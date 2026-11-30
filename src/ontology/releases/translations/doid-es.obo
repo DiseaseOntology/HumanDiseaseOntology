@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: doid/releases/2026-10-29/translations/doid-es.obo
-date: 29:10:2026 18:44
+data-version: doid/releases/2026-11-30/translations/doid-es.obo
+date: 30:11:2026 17:45
 saved-by: lschriml
 subsetdef: DO_AGR_slim "DO_AGR_slim"
 subsetdef: DO_cancer_slim "DO_cancer_slim"
@@ -33,7 +33,7 @@ property_value: dc:language "en" xsd:string
 property_value: dc:language "es" xsd:string
 property_value: dc:title "Human Disease Ontology" xsd:string
 property_value: IAO:0000700 DOID:4
-property_value: owl:versionInfo "2026-10-29" xsd:string
+property_value: owl:versionInfo "2026-11-30" xsd:string
 property_value: terms:license https://creativecommons.org/publicdomain/zero/1.0/
 
 [Term]
@@ -6421,20 +6421,21 @@ is_a: DOID:225 ! síndrome
 [Term]
 id: DOID:0050661
 name: distrofia macular viteliforme
-def: "Una degeneración macular que se caracteriza por la alteración de las células de una pequeña zona cercana al centro de la retina, la mácula, y puede causar una pérdida progresiva de la vista." [url:http\://en.wikipedia.org/wiki/Vitelliform_macular_dystrophy, url:http\://ghr.nlm.nih.gov/condition/vitelliform-macular-dystrophy]
+def: "Una degeneración macular que se caracteriza por la alteración de las células de una pequeña zona cercana al centro de la retina, la mácula, y puede causar una pérdida progresiva de la vista." [url:http\://en.wikipedia.org/wiki/Vitelliform_macular_dystrophy, url:https\://medlineplus.gov/genetics/condition/vitelliform-macular-dystrophy/, url:https\://pubmed.ncbi.nlm.nih.gov/23993198/]
 subset: DO_rare_slim
-xref: GARD:10120
-xref: GARD:182
+xref: GARD:0022762
 xref: ICD10CM:H35.5
 xref: MESH:D057826
-xref: MIM:153700
-xref: MIM:153840
-xref: MIM:608161
-xref: MIM:616151
-xref: MIM:616152
-xref: ORDO:1243
-xref: ORDO:99000
+xref: MIM:PS153840
+xref: NCI:C118788
+xref: UMLS_CUI:C0339510
 is_a: DOID:4448 ! degeneración macular
+property_value: skos:broadMatch "ICD10CM:H35.5" xsd:string
+property_value: skos:exactMatch "GARD:0022762" xsd:string
+property_value: skos:exactMatch "MESH:D057826" xsd:string
+property_value: skos:exactMatch "MIM:PS153840" xsd:string
+property_value: skos:exactMatch "NCI:C118788" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0339510" xsd:string
 
 [Term]
 id: DOID:0050662
@@ -14253,15 +14254,19 @@ id: DOID:0060321
 name: hernia umbilical
 def: "Enfermedad intestinal caracterizada por la protrusión de parte del intestino a través de una apertura en los músculos abdominales." [url:http\://www.mayoclinic.org/diseases-conditions/umbilical-hernia/basics/definition/con-20025630, url:https\://en.wikipedia.org/wiki/Umbilical_hernia]
 subset: NCIthesaurus
-xref: ICD10CM:Q79.2
-xref: ICD9CM:756.72
-xref: MESH:D000099245
-xref: NCI:C98997
+xref: ICD10CM:K42
+xref: ICD9CM:553.1
+xref: MESH:D006554
+xref: NCI:C118375
 xref: SNOMEDCT_US_2025_09_01:49324006
-xref: SNOMEDCT_US_2025_09_01:5867007
-xref: UMLS_CUI:C0795690
-xref: UMLS_CUI:C1306503
+xref: UMLS_CUI:C0019322
 is_a: DOID:5295 ! enfermedad intestinal
+property_value: skos:exactMatch "ICD10CM:K42" xsd:string
+property_value: skos:exactMatch "ICD9CM:553.1" xsd:string
+property_value: skos:exactMatch "MESH:D006554" xsd:string
+property_value: skos:exactMatch "NCI:C118375" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0019322" xsd:string
+property_value: skos:narrowMatch "ICD9CM:551.1" xsd:string
 creation_date: 2015-02-25T15:58:35Z
 
 [Term]
@@ -14326,18 +14331,22 @@ creation_date: 2015-02-25T17:47:25Z
 [Term]
 id: DOID:0060327
 name: onfalocele
-def: "A physical disorder characterized by a defect in the development of the abdominal wall muscles, resulting in the intestines, liver and other organs to remain outside of the abdomen in a sac." [url:http\://en.wikipedia.org/wiki/Omphalocele, url:http\://www.nlm.nih.gov/medlineplus/ency/article/000994.htm]
+def: "A physical disorder characterized by the herniation of membrane-covered internal organs into the open base of the umbilical cord." [url:http\://en.wikipedia.org/wiki/Omphalocele, url:http\://www.nlm.nih.gov/medlineplus/ency/article/000994.htm]
 subset: NCIthesaurus
 xref: ICD10CM:Q79.2
 xref: ICD9CM:756.72
 xref: MESH:D000099245
-xref: MIM:164750
 xref: NCI:C98997
-xref: SNOMEDCT_US_2025_09_01:49324006
-xref: SNOMEDCT_US_2025_09_01:5867007
+xref: ORDO:660
+xref: SNOMEDCT_US_2026_09_01:18735004
 xref: UMLS_CUI:C0795690
-xref: UMLS_CUI:C1306503
 is_a: DOID:0080015 ! trastorno físico
+property_value: skos:exactMatch "ICD10CM:Q79.2" xsd:string
+property_value: skos:exactMatch "ICD9CM:756.72" xsd:string
+property_value: skos:exactMatch "MESH:D000099245" xsd:string
+property_value: skos:exactMatch "NCI:C98997" xsd:string
+property_value: skos:exactMatch "ORDO:660" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0795690" xsd:string
 creation_date: 2015-02-25T17:54:05Z
 
 [Term]
@@ -24860,6 +24869,288 @@ is_a: DOID:12930 ! Miocardiopatía dilatada
 property_value: skos:exactMatch "MIM:621595" xsd:string
 
 [Term]
+id: DOID:0061419
+name: ectodermal dysplasia 19 hypohydrotic/tooth/nail type
+def: "An ectodermal dysplasia that is characterized by absent sweat glands, hidradenitis suppurativa-like symptoms, onychodysplasia, oligodontia (with natal teeth in some patients), sensorineural hearing impairment and that has_material_basis_in heterozygous mutation in the IRF6 gene on chromosome 1q32.2." [url:https\://pubmed.ncbi.nlm.nih.gov/42487474/]
+xref: MIM:621749
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:2121 ! displasia ectodérmica
+property_value: skos:exactMatch "MIM:621749" xsd:string
+
+[Term]
+id: DOID:0061420
+name: odontoonychodermal dysplasia
+def: "An ectodermal dysplasia that is characterized by dry hair, severe hypodontia, smooth tongue with marked reduction of fungiform and filiform papillae, onychodysplasia, hyperkeratosis of the palms and soles, hypo- and hyperhidrosis of the skin, atrophic patches on the face and that has_material_basis_in homozygous or compound heterozygous mutation in the WNT10A gene on chromosome on chromosome 2q35." [url:https\://pubmed.ncbi.nlm.nih.gov/17847007/, url:https\://pubmed.ncbi.nlm.nih.gov/30569517/]
+xref: MIM:257980
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:2121 ! displasia ectodérmica
+property_value: skos:exactMatch "MIM:257980" xsd:string
+
+[Term]
+id: DOID:0061421
+name: ectodermal dysplasia 17 with or without limb malformations
+def: "An ectodermal dysplasia that is characterized by hypohidrosis and hair and tooth anomalies, with milder nail changes. The limb malformations seen in some patients include radial ray defects and unilateral or bilateral ectrodactyly, and that has_material_basis_in heterozygous mutation in the LEF1 gene on chromosome 4q25." [url:https\://pubmed.ncbi.nlm.nih.gov/35583550/, url:https\://pubmed.ncbi.nlm.nih.gov/39107921/]
+xref: MIM:621224
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:2121 ! displasia ectodérmica
+property_value: skos:exactMatch "MIM:621224" xsd:string
+
+[Term]
+id: DOID:0061422
+name: familial thoracic aortic aneurysm 7
+def: "A thoracic aortic aneurysm characterized by increased proteoglycan deposition and mild elastic fiber thinning and fragmentation, along with a significant increase in the presence of small arteries in the medial layer of the aorta and that has_material_basis_in heterozygous mutation in the MYLK gene on chromosome 3q21.1." [url:https\://pubmed.ncbi.nlm.nih.gov/21055718/, url:https\://pubmed.ncbi.nlm.nih.gov/27586135/, url:https\://pubmed.ncbi.nlm.nih.gov/29544503/]
+xref: MIM:613780
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:613780" xsd:string
+
+[Term]
+id: DOID:0061423
+name: familial thoracic aortic aneurysm 2
+def: "A thoracic aortic aneurysm that has_material_basis_in variation in the chromosome region 5q13-q14." [url:https\://pubmed.ncbi.nlm.nih.gov/11369686/]
+xref: MIM:607087
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:607087" xsd:string
+
+[Term]
+id: DOID:0061424
+name: familial thoracic aortic aneurysm 10
+def: "A thoracic aortic aneurysm characterized by focal loss of elastin fibers and smooth muscle cells, but limited deposition of proteoglycans and that has_material_basis_in  heterozygous mutation in the LOX gene on chromosome 5q23.1." [url:https\://pubmed.ncbi.nlm.nih.gov/26838787/, url:https\://pubmed.ncbi.nlm.nih.gov/27432961/]
+xref: MIM:617168
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:617168" xsd:string
+
+[Term]
+id: DOID:0061425
+name: familial thoracic aortic aneurysm 8
+def: "A thoracic aortic aneurysm and that has_material_basis_in heterozygous mutation in the PRKG1 gene on chromosome 10q11.23-q21.1." [url:https\://pubmed.ncbi.nlm.nih.gov/16646045/]
+xref: MIM:615436
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:615436" xsd:string
+
+[Term]
+id: DOID:0061426
+name: familial thoracic aortic aneurysm 6
+def: "A thoracic aortic aneurysm that has_material_basis_in heterozygous mutation in the ACTA2 gene, encoding vascular smooth muscle actin, on chromosome 10q23.31." [url:https\://pubmed.ncbi.nlm.nih.gov/17994018/]
+xref: MIM:611788
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:611788" xsd:string
+
+[Term]
+id: DOID:0061427
+name: familial thoracic aortic aneurysm 1
+def: "A thoracic aortic aneurysm that has_material_basis_in variation in the chromosome region 11q23.3-q24." [url:https\://pubmed.ncbi.nlm.nih.gov/11369687/, url:https\://pubmed.ncbi.nlm.nih.gov/17676603/, url:https\://pubmed.ncbi.nlm.nih.gov/3455236/, url:https\://pubmed.ncbi.nlm.nih.gov/4112361/]
+xref: MIM:607086
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:607086" xsd:string
+
+[Term]
+id: DOID:0061428
+name: familial thoracic aortic aneurysm 9
+def: "A thoracic aortic aneurysm that has_material_basis_in heterozygous mutation in the MFAP5 gene on chromosome 12p13.31." [url:https\://pubmed.ncbi.nlm.nih.gov/25434006/]
+xref: MIM:616166
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:616166" xsd:string
+
+[Term]
+id: DOID:0061429
+name: familial thoracic aortic aneurysm 12
+def: "A thoracic aortic aneurysm characterized by dilation of the arterial wall associated with a progressive loss of its ability to withstand the wall tension generated by high intraluminal pressure, which can lead to intramural or complete acute vessel wall rupture and that has_material_basis_in heterozygous mutation in the THSD4 gene on chromosome 15q23." [url:https\://pubmed.ncbi.nlm.nih.gov/32855533/]
+xref: MIM:619825
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:619825" xsd:string
+
+[Term]
+id: DOID:0061430
+name: familial thoracic aortic aneurysm 4
+def: "A thoracic aortic aneurysm that has_material_basis_in heterozygous mutations in the MYH11 gene on chromosome 16p13.11." [url:https\://pubmed.ncbi.nlm.nih.gov/11249915/, url:https\://pubmed.ncbi.nlm.nih.gov/14722581/, url:https\://pubmed.ncbi.nlm.nih.gov/15998682/]
+xref: MIM:132900
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:14004 ! aneurisma de aorta torácica
+property_value: skos:exactMatch "MIM:132900" xsd:string
+
+[Term]
+id: DOID:0061431
+name: arthrogryposis multiplex congenita 9 with immunodeficiency
+def: "An arthrogryposis multiplex congenita characterized by congenital contractures of the upper and lower limbs, central hypotonia, limb hypertonia, profound neurodevelopmental delay, and immunodeficiency, usually associated with neutropenia and hypogammaglobulinemia and that has_material_basis_in homozygous mutation in the SENP7 gene on chromosome 3q12.3." [url:https\://pubmed.ncbi.nlm.nih.gov/37460201/, url:https\://pubmed.ncbi.nlm.nih.gov/38972567/]
+xref: MIM:621758
+is_a: DOID:0080954 ! artrogriposis múltiple congénita
+property_value: skos:exactMatch "MIM:621758" xsd:string
+
+[Term]
+id: DOID:0061432
+name: arthrogryposis multiplex congenita 8 neurogenic type
+def: "An arthrogryposis multiplex congenita characterized by severe neurologic manifestations since prenatal development, including arthrogryposis multiplex congenita, abnormal fetal movements epilepsy, profound developmental delay, limb spasticity, severe respiratory insufficiency, and poor feeding and that has_material_basis_in homozygous or compound heterozygous mutations in the PSMF1 gene on chromosome 20p13." [url:https\://pubmed.ncbi.nlm.nih.gov/41986367/]
+xref: MIM:621695
+is_a: DOID:0080954 ! artrogriposis múltiple congénita
+property_value: skos:exactMatch "MIM:621695" xsd:string
+
+[Term]
+id: DOID:0061433
+name: X-linked arthrogryposis multiplex congenita 7
+def: "An arthrogryposis multiplex congenita characterized by the development of joint contractures in utero and that has_material_basis_in hemizygous mutation in the THOC2 gene on chromosome Xq25." [url:https\://pubmed.ncbi.nlm.nih.gov/34976470/, url:https\://pubmed.ncbi.nlm.nih.gov/37945483/]
+xref: MIM:301127
+is_a: DOID:0050735 ! enfermedad monogénica ligada al cromosoma X
+is_a: DOID:0080954 ! artrogriposis múltiple congénita
+property_value: skos:exactMatch "MIM:301127" xsd:string
+
+[Term]
+id: DOID:0061434
+name: Ehlers-Danlos syndrome classic-like 3
+def: "An Ehlers-Danlos syndrome characterized by joint hypermobility and frequent joint dislocations, atrophic scarring, prolonged bleeding time, and age-related aortic dilatation and rupture and that has_material_basis_in heterozygous mutation in the THBS2 gene on chromosome 6q27." [url:https\://pubmed.ncbi.nlm.nih.gov/38433265/]
+xref: MIM:620865
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:13359 ! síndrome de Ehlers-Danlos
+property_value: skos:exactMatch "MIM:620865" xsd:string
+
+[Term]
+id: DOID:0061435
+name: erythrokeratodermia variabilis et progressiva 7
+def: "An erythrokeratodermia variabilis that is characterized by palmoplantar keratoderma that extends to the dorsal surface of the hands and feet (transgrediens), as well as erythematous annular skin lesions and that has_material_basis_in homozygous mutation in the PERP gene on chromosome 6q23.3." [url:https\://pubmed.ncbi.nlm.nih.gov/30321533/, url:https\://pubmed.ncbi.nlm.nih.gov/31898316/]
+xref: MIM:619209
+is_a: DOID:0050467 ! eritroqueratodermia variabilis
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+property_value: skos:exactMatch "MIM:619209" xsd:string
+
+[Term]
+id: DOID:0061436
+name: focal segmental glomerulosclerosis 10
+def: "A focal segmental glomerulosclerosis characterized by isolated glomerulopathy without extrarenal manifestations and that has_material_basis_in heterozygous mutation in the LMX1B gene on chromosome 9q33.3." [url:https\://pubmed.ncbi.nlm.nih.gov/27450397/, url:https\://pubmed.ncbi.nlm.nih.gov/28059119/, url:https\://pubmed.ncbi.nlm.nih.gov/32356190/]
+xref: MIM:256020
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:1312 ! glomeruloesclerosis segmentaria focal
+property_value: skos:exactMatch "MIM:256020" xsd:string
+
+[Term]
+id: DOID:0061437
+name: spermatogenic failure 105
+def: "A spermatogenic failure that is characterized by male infertility due to asthenoteratozoospermia and that has_material_basis_in homozygous or compound heterozygous mutation in the ADGB gene on chromosome 6q24.3." [url:https\://pubmed.ncbi.nlm.nih.gov/36995441/, url:https\://pubmed.ncbi.nlm.nih.gov/38385883/, url:https\://pubmed.ncbi.nlm.nih.gov/41834962/]
+xref: MIM:621783
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:0111910 ! fallo espermatogénico
+property_value: skos:exactMatch "MIM:621783" xsd:string
+
+[Term]
+id: DOID:0061438
+name: spermatogenic failure 104
+def: "A spermatogenic failure that is characterized by male infertility due to asthenozoospermia and that has_material_basis_in homozygous mutation in the CCDC9 gene on chromosome 19q13.32." [url:https\://pubmed.ncbi.nlm.nih.gov/31502483/]
+xref: MIM:621766
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:0111910 ! fallo espermatogénico
+property_value: skos:exactMatch "MIM:621766" xsd:string
+
+[Term]
+id: DOID:0061439
+name: hypogonadotropic hypogonadism 27 without anosmia
+def: "A hypogonadotropic hypogonadism characterized by lack of pubertal development associated with onset of obesity in early adolescence and that has_material_basis_in homozygous mutation in the NHLH2 gene on chromosome 1p31.1." [url:https\://pubmed.ncbi.nlm.nih.gov/35066646/]
+xref: MIM:619755
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:0090070 ! Hipogonadismo hipogonadotrópico
+property_value: skos:exactMatch "MIM:619755" xsd:string
+
+[Term]
+id: DOID:0061440
+name: hypogonadotropic hypogonadism 25 with anosmia
+def: "A hypogonadotropic hypogonadism characterized by delayed or absent puberty with low gonadotropic hormones in the setting of low testosterone or estradiol and that has_material_basis_in heterozygous mutation in the NDNF gene on chromosome 4q27." [url:https\://pubmed.ncbi.nlm.nih.gov/31883645/]
+xref: MIM:618841
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:0090070 ! Hipogonadismo hipogonadotrópico
+property_value: skos:exactMatch "MIM:618841" xsd:string
+
+[Term]
+id: DOID:0061441
+name: hypogonadotropic hypogonadism 26 with or without anosmia
+def: "A hypogonadotropic hypogonadism characterized by micropenis and cryptorchidism at birth in male patients, and absent puberty and anosmia in male or female patients and that has_material_basis_in heterozygous mutation in the TCF12 gene on chromosome 15q21.3." [url:https\://pubmed.ncbi.nlm.nih.gov/32620954/]
+xref: MIM:619718
+is_a: DOID:0050739 ! enfermedad genética autosómica
+is_a: DOID:0090070 ! Hipogonadismo hipogonadotrópico
+property_value: skos:exactMatch "MIM:619718" xsd:string
+
+[Term]
+id: DOID:0061442
+name: frontotemporal dementia and/or amyotrophic lateral sclerosis 5
+def: "An amyotrophic lateral sclerosis characterized by onset of ALS or FTD symptoms in adulthood and that has_material_basis_in heterozygous mutation in the CCNF gene on chromosome 16p13.3." [url:https\://pubmed.ncbi.nlm.nih.gov/27080313/]
+xref: MIM:619141
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:332 ! esclerosis lateral amiotrófica
+property_value: skos:exactMatch "MIM:619141" xsd:string
+
+[Term]
+id: DOID:0061443
+name: frontotemporal dementia and/or amyotrophic lateral sclerosis 8
+def: "An amyotrophic lateral sclerosis characterized by adult-onset dementia manifest as memory impairment, executive dysfunction, and behavioral or personality changes and that has_material_basis_in heterozygous mutation in the CYLD gene on chromosome 16q12.1." [url:https\://pubmed.ncbi.nlm.nih.gov/23338750/]
+xref: MIM:619132
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:332 ! esclerosis lateral amiotrófica
+property_value: skos:exactMatch "MIM:619132" xsd:string
+
+[Term]
+id: DOID:0061444
+name: pontocerebellar hypoplasia type 17
+def: "A pontocerebellar hypoplasia characterized by neonatal hypotonia, severe feeding difficulties, and respiratory insufficiency. Brain imaging shows cerebellar and brainstem hypoplasia and that has_material_basis_in homozygous mutation in the PRDM13 gene on chromosome 6q16.2." [url:https\://pubmed.ncbi.nlm.nih.gov/35390279/]
+xref: MIM:619909
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:0060264 ! hipoplasia pontocerebelosa
+property_value: skos:exactMatch "MIM:619909" xsd:string
+
+[Term]
+id: DOID:0061445
+name: ectodermal dysplasia 20 hair/nail type
+def: "An ectodermal dysplasia characterized by palmoplantar keratoderma (PPK), nail dystrophy, and hair abnormalities, with some patients exhibiting abundant hair, and some showing sparse hair and that has_material_basis_in homozygous mutation in the gene SACK1G on chromosome 17p11.2." [url:https\://pubmed.ncbi.nlm.nih.gov/29138053/, url:https\://pubmed.ncbi.nlm.nih.gov/39043225/, url:https\://pubmed.ncbi.nlm.nih.gov/41384122/]
+xref: MIM:621791
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:2121 ! displasia ectodérmica
+property_value: skos:exactMatch "MIM:621791" xsd:string
+
+[Term]
+id: DOID:0061446
+name: generalized epilepsy with febrile seizures plus 12
+def: "A generalized epilepsy with febrile seizures characterized by variable types of seizures, most often febrile seizures, sometimes combined with additional nonfebrile seizures, including focal or generalized seizures and that has_material_basis_in heterozygous mutation in the SLC32A1 gene on chromosome 20q11.23." [url:https\://pubmed.ncbi.nlm.nih.gov/34038384/]
+xref: MIM:620755
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:0060170 ! epilepsia generalizada con convulsiones febriles
+property_value: skos:exactMatch "MIM:620755" xsd:string
+
+[Term]
+id: DOID:0061447
+name: progressive myoclonus epilepsy 12
+def: "A progressive myoclonus epilepsy  characterized by onset of tonic-clonic seizures and/or myoclonus in the second decade of life and that has_material_basis_in homozygous mutation in the SLC7A6OS gene on chromosome 16q22.1." [url:https\://pubmed.ncbi.nlm.nih.gov/33085104/]
+xref: MIM:619191
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:891 ! epilepsia mioclónica progresiva
+property_value: skos:exactMatch "MIM:619191" xsd:string
+
+[Term]
+id: DOID:0061448
+name: progressive myoclonus epilepsy 11
+def: "A progressive myoclonus epilepsy characterized by onset of developmental regression and various types of seizures around 2 years of age after relatively normal early development and that has_material_basis_in heterozygous mutation in the SEMA6B gene on chromosome 19p13.3." [url:https\://pubmed.ncbi.nlm.nih.gov/32169168/]
+xref: MIM:618876
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:891 ! epilepsia mioclónica progresiva
+property_value: skos:exactMatch "MIM:618876" xsd:string
+
+[Term]
+id: DOID:0061449
+name: autosomal omphalocele
+def: "An omphalocele that has_material_basis_in autosomal inheritance." [url:https\://pubmed.ncbi.nlm.nih.gov/20635337/]
+xref: MIM:164750
+is_a: DOID:0050739 ! enfermedad genética autosómica
+is_a: DOID:0060327 ! onfalocele
+
+[Term]
+id: DOID:0061450
+name: X-linked omphalocele
+def: "An omphalocele that has_material_basis_in X-linked inheritance." [url:https\://pubmed.ncbi.nlm.nih.gov/434891/]
+xref: MIM:310980
+is_a: DOID:0050735 ! enfermedad monogénica ligada al cromosoma X
+is_a: DOID:0060327 ! onfalocele
+
+[Term]
 id: DOID:0070000
 name: aciduria 3-metilglutacónica tipo 8
 def: "Una aciduria 3-metilglutacónica que tiene_como_base una mutación homocigota en el gen HTRA2 del cromosoma 2p13." [url:https\://www.ncbi.nlm.nih.gov/pubmed/27208207, url:https\://www.ncbi.nlm.nih.gov/pubmed/27696117]
@@ -28268,9 +28559,13 @@ id: DOID:0070339
 name: hipoplasia/atrofia cerebelosa, epilepsia y retraso global del desarrollo
 def: "Un síndrome con una malformación cerebelosa como rasgo principal caracterizado por hipoplasia cerebelosa, cambios pigmentarios retinianos bilaterales, discapacidad intelectual que puede ir de leve a moderada y un retraso pronunciado en el desarrollo del lenguaje. Se presenta con un retraso temprano del desarrollo, deficiencia visual central y periférica no progresiva o cambios retinianos asintomáticos, hipotonía, ataxia no progresiva y nistagmo." [url:https\://pubmed.ncbi.nlm.nih.gov/31785787/]
 subset: DO_rare_slim
+xref: ICD10CM:Q04.3
 xref: MIM:213000
-xref: ORDO:2246
-is_a: DOID:225 ! síndrome
+xref: UMLS_CUI:C5231391
+is_a: DOID:0060308 ! trastorno autosómico recesivo del desarrollo intelectual
+property_value: skos:broadMatch "ICD10CM:Q04.3" xsd:string
+property_value: skos:exactMatch "MIM:213000" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5231391" xsd:string
 
 [Term]
 id: DOID:0070340
@@ -33906,6 +34201,7 @@ xref: UMLS_CUI:C5935608
 xref: UMLS_CUI:C6012284
 is_a: DOID:0050736 ! enfermedad autosómica dominante
 is_a: DOID:225 ! síndrome
+is_a: DOID:65 ! enfermedad del tejido conectivo
 property_value: skos:closeMatch "UMLS_CUI:C6012284" xsd:string
 property_value: skos:exactMatch "GARD:0028322" xsd:string
 property_value: skos:exactMatch "MIM:620789" xsd:string
@@ -34054,6 +34350,227 @@ property_value: skos:exactMatch "GARD:0027196" xsd:string
 property_value: skos:exactMatch "MIM:620939" xsd:string
 property_value: skos:exactMatch "ORDO:675775" xsd:string
 property_value: skos:exactMatch "UMLS_CUI:C5975380" xsd:string
+
+[Term]
+id: DOID:0070855
+name: cerebellar hypoplasia-tapetoretinal degeneration syndrome
+def: "A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus." [url:https\://pubmed.ncbi.nlm.nih.gov/1622524/, url:https\://pubmed.ncbi.nlm.nih.gov/2768782/]
+subset: DO_rare_slim
+xref: GARD:0001196
+xref: ORDO:2246
+xref: SNOMEDCT_US_2026_09_01:715436007
+xref: UMLS_CUI:C4275139
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:225 ! síndrome
+property_value: skos:broadMatch "ICD10CM:Q04.3" xsd:string
+property_value: skos:exactMatch "GARD:0001196" xsd:string
+property_value: skos:exactMatch "ORDO:2246" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4275139" xsd:string
+
+[Term]
+id: DOID:0070856
+name: vitelliform macular dystrophy 1
+def: "A vitelliform macular dystrophy characterized by autosomal dominant inheritance and potentially normal electrooculography, even when severe loss of vision is present, but reliably identifiable macular dystrophy using fluorescein angiography that is not a result from mutation in the BEST1, PHRP2, IMPG1, or IMPG2 genes." [url:https\://pubmed.ncbi.nlm.nih.gov/23993198/, url:https\://pubmed.ncbi.nlm.nih.gov/9246008/]
+subset: DO_rare_slim
+xref: GARD:0010120
+xref: MIM:153840
+xref: UMLS_CUI:C4551953
+is_a: DOID:0050661 ! distrofia macular viteliforme
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+property_value: skos:broadMatch "MESH:C537832" xsd:string
+property_value: skos:broadMatch "UMLS_CUI:C1835178" xsd:string
+property_value: skos:exactMatch "GARD:0010120" xsd:string
+property_value: skos:exactMatch "MIM:153840" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4551953" xsd:string
+
+[Term]
+id: DOID:0070857
+name: vitelliform macular dystrophy 2
+def: "A vitelliform macular dystrophy that has_material_basis_in heterozygous mutation in the BEST1 gene, encoding bestrophin 1, on chromosome 11q12." [url:https\://eyewiki.org/Best_Disease_and_Bestrophinopathies, url:https\://ncbi.nlm.nih.gov/books/NBK1167/, url:https\://pubmed.ncbi.nlm.nih.gov/1302019/, url:https\://pubmed.ncbi.nlm.nih.gov/2126969]
+subset: DO_rare_slim
+xref: GARD:0000182
+xref: MIM:153700
+xref: ORDO:1243
+xref: SNOMEDCT_US_2026_09_01:763387005
+xref: UMLS_CUI:C2745945
+is_a: DOID:0050661 ! distrofia macular viteliforme
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+property_value: skos:exactMatch "GARD:0000182" xsd:string
+property_value: skos:exactMatch "MIM:153700" xsd:string
+property_value: skos:exactMatch "ORDO:1243" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C2745945" xsd:string
+
+[Term]
+id: DOID:0070858
+name: vitelliform macular dystrophy 3
+def: "A vitelliform macular dystrophy characterized by a solitary, oval, slightly elevated yellowish subretinal lesion of the fovea that has_material_basis_in heterozygous mutation in the PRPH2 gene on chromosome 6p21." [url:https\://pubmed.ncbi.nlm.nih.gov/11583679/, url:https\://pubmed.ncbi.nlm.nih.gov/21269699/, url:https\://pubmed.ncbi.nlm.nih.gov/9338584/]
+subset: DO_rare_slim
+xref: GARD:0025431
+xref: MIM:608161
+is_a: DOID:0050661 ! distrofia macular viteliforme
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+property_value: skos:exactMatch "GARD:0025431" xsd:string
+property_value: skos:exactMatch "MIM:608161" xsd:string
+
+[Term]
+id: DOID:0070859
+name: vitelliform macular dystrophy 4
+def: "A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, small satellite drusen-like lesions in the foveal area, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculography that has_material_basis_in heterozygous, homozygous, or compound heterozygous mutation in the IMPG1 gene on chromosome 6q14." [url:https\://pubmed.ncbi.nlm.nih.gov/23993198/, url:https\://pubmed.ncbi.nlm.nih.gov/25085631/, url:https\://pubmed.ncbi.nlm.nih.gov/28644393/]
+subset: DO_rare_slim
+xref: GARD:0016064
+xref: MIM:616151
+xref: UMLS_CUI:C4015342
+is_a: DOID:0050661 ! distrofia macular viteliforme
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+property_value: skos:exactMatch "GARD:0016064" xsd:string
+property_value: skos:exactMatch "MIM:616151" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4015342" xsd:string
+
+[Term]
+id: DOID:0070860
+name: vitelliform macular dystrophy 5
+def: "A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculopathy that has_material_basis_in heterozygous mutation in the IMPG2 gene on chromosome 3q12." [url:https\://pubmed.ncbi.nlm.nih.gov/25085631, url:https\://pubmed.ncbi.nlm.nih.gov/28644393/]
+subset: DO_rare_slim
+xref: GARD:0016065
+xref: MIM:616152
+xref: UMLS_CUI:C4015343
+is_a: DOID:0050661 ! distrofia macular viteliforme
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+property_value: skos:exactMatch "GARD:0016065" xsd:string
+property_value: skos:exactMatch "MIM:616152" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4015343" xsd:string
+
+[Term]
+id: DOID:0070861
+name: Mitchell-Riley syndrome
+def: "A syndrome characterized by neonatal diabetes, pancreatic hypoplasia, intestinal atresia, and gallbladder aplasia or hypoplasia that has_material_basis_in homozygous or compound heterozygous mutation in the RFX6 gene on chromosome 6q22." [url:https\://pubmed.ncbi.nlm.nih.gov/15592663/, url:https\://pubmed.ncbi.nlm.nih.gov/20148032/, url:https\://pubmed.ncbi.nlm.nih.gov/26264437/]
+subset: DO_rare_slim
+xref: GARD:0005237
+xref: MIM:615710
+xref: ORDO:293864
+xref: SNOMEDCT_US_2026_09_01:773673002
+xref: UMLS_CUI:C2748662
+xref: UMLS_CUI:C4751130
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:225 ! síndrome
+is_a: DOID:26 ! enfermedad del páncreas
+property_value: skos:exactMatch "GARD:0005237" xsd:string
+property_value: skos:exactMatch "MIM:615710" xsd:string
+property_value: skos:exactMatch "ORDO:293864" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C2748662" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4751130" xsd:string
+
+[Term]
+id: DOID:0070862
+name: congenital neuromuscular disorder with dysmorphic facies
+def: "A syndrome characterized by impaired skeletal muscle development, usually resulting in hypotonia and secondary joint contractures, dysmorphic facial features and additional variable features including motor delay, speech delay, microcephaly, and impaired intellectual development that has_material_basis_in homozygous mutation in the FILIP1 gene on chromosome 6q14." [url:https\://pubmed.ncbi.nlm.nih.gov/36943452/, url:https\://pubmed.ncbi.nlm.nih.gov/37163662/]
+subset: DO_rare_slim
+xref: GARD:0027012
+xref: MIM:620775
+xref: UMLS_CUI:C5935643
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:225 ! síndrome
+property_value: skos:exactMatch "GARD:0027012" xsd:string
+property_value: skos:exactMatch "MIM:620775" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935643" xsd:string
+
+[Term]
+id: DOID:0070863
+name: El Hayek-Chahrour neurodevelopmental syndrome
+def: "An autosomal recessive intellectual developmental disorder characterized by absent speech, impaired intellectual development, and autism that has_material_basis_in homozygous mutation in the KDM5A gene on chromosome 12p13." [url:https\://pubmed.ncbi.nlm.nih.gov/33350388/]
+subset: DO_rare_slim
+xref: MIM:620820
+xref: UMLS_CUI:C5935620
+is_a: DOID:0060308 ! trastorno autosómico recesivo del desarrollo intelectual
+property_value: skos:exactMatch "MIM:620820" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935620" xsd:string
+
+[Term]
+id: DOID:0070864
+name: acute transient encephalopathy
+def: "A nervous system disease characterized by episodes of neurologic dysfunction following treatment with specific medications or onset of acute illness that has_material_basis_in compound heterozygous mutation in the ABCB1 gene on chromosome 7q21." [url:https\://pubmed.ncbi.nlm.nih.gov/32627353/, url:https\://pubmed.ncbi.nlm.nih.gov/32813957/]
+subset: DO_rare_slim
+xref: MIM:620950
+xref: UMLS_CUI:C5975397
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:863 ! enfermedad del sistema nervioso
+property_value: skos:exactMatch "MIM:620950" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5975397" xsd:string
+
+[Term]
+id: DOID:0070865
+name: immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency
+def: "An immune system disease characterized by highly variable immunologic features with onset ranging from infancy to adulthood that has_material_basis_in homozygous mutation in the IRAK2 gene on chromosome 3p25.3." [url:https\://pubmed.ncbi.nlm.nih.gov/42168171/]
+subset: DO_rare_slim
+xref: MIM:621671
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:2914 ! enfermedad del sistema inmunitario
+property_value: skos:exactMatch "MIM:621671" xsd:string
+
+[Term]
+id: DOID:0070866
+name: intellectual developmental disorder with polymicrogyria and seizures
+def: "An autosomal dominant intellectual developmental disorder characterized by developmental delay of varying severity, mildly impaired intellectual development, seizures, and polymicrogyria on brain imaging that has_material_basis_in heterozygous mutation in the TCP1 gene on chromosome 6q25." [url:https\://pubmed.ncbi.nlm.nih.gov/39480921/]
+subset: DO_rare_slim
+xref: MIM:621021
+xref: UMLS_CUI:C5975535
+is_a: DOID:0060307 ! trastorno del desarrollo intelectual autosómico dominante
+property_value: skos:exactMatch "MIM:621021" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5975535" xsd:string
+
+[Term]
+id: DOID:0070867
+name: Jeffries-Lakhani neurodevelopmental syndrome
+def: "An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia, early-onset seizures, and global developmental delay with motor delay, speech delay, and impaired intellectual development that has_material_basis_in homozygous or compound heterozygous mutations in the CRELD1 gene on chromosome 3p25." [url:https\://pubmed.ncbi.nlm.nih.gov/37947183/]
+subset: DO_rare_slim
+xref: MIM:620771
+xref: UMLS_CUI:C5935596
+is_a: DOID:0060308 ! trastorno autosómico recesivo del desarrollo intelectual
+property_value: skos:exactMatch "MIM:620771" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935596" xsd:string
+
+[Term]
+id: DOID:0070868
+name: Karayol-Borroto-Haghshenas neurodevelopmental syndrome
+def: "An autosomal dominant intellectual developmental disorder characterized by developmental delay and impaired intellectual development with a high prevalence of motor disease, dysmorphisms, and psychiatric conditions including autism spectrum disorder that has_material_basis_in heterozygous mutation in the MSL2 gene on chromosome 3q22." [url:https\://pubmed.ncbi.nlm.nih.gov/38815585/]
+xref: MIM:620985
+is_a: DOID:0060307 ! trastorno del desarrollo intelectual autosómico dominante
+property_value: skos:exactMatch "MIM:620985" xsd:string
+
+[Term]
+id: DOID:0070869
+name: Lemire-Marshall-Drivas-Chitayat syndrome
+def: "A syndrome characterized by variable clinical features of ventriculomegaly/hydrocephalus, midline brain anomalies, midline cleft lip/palate, cryptophthalmos/anophthalmia, postaxial polydactyly, and a wide first-toe gap that has_material_basis_in homozygous or compound heterozygous mutation in the CDK20 gene on chromosome 9q22." [url:https\://pubmed.ncbi.nlm.nih.gov/42409022/]
+subset: DO_rare_slim
+xref: MIM:621676
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:225 ! síndrome
+property_value: skos:exactMatch "MIM:621676" xsd:string
+
+[Term]
+id: DOID:0070870
+name: macular dystrophy with or without cone dysfunction
+def: "A macular degeneration characterized by progressive reduced visual acuity and macular atrophy involving the fovea that has_material_basis_in homozygous mutation in the SAMD7 gene on chromosome 3q26." [url:https\://pubmed.ncbi.nlm.nih.gov/38272031/]
+subset: DO_rare_slim
+xref: GARD:0027008
+xref: MIM:620762
+xref: UMLS_CUI:C5935594
+is_a: DOID:0050737 ! enfermedad autosómica recesiva
+is_a: DOID:4448 ! degeneración macular
+property_value: skos:exactMatch "GARD:0027008" xsd:string
+property_value: skos:exactMatch "MIM:620762" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935594" xsd:string
+
+[Term]
+id: DOID:0070871
+name: MAGIS syndrome
+def: "A syndrome characterized by a highly variable phenotype, even among those with the same mutation, with onset of the most prominent features between birth and early childhood and including poor overall growth, short stature, recurrent infections due to immunodeficiency, immune dysregulation with autoimmune features, variable neurodevelopmental delay, dysmorphic facial features, skeletal abnormalities such as scoliosis, and structural midline brain defects that has_material_basis_in heterozygous mutation in the GNAI2 gene on chromosome 3p21." [url:https\://pubmed.ncbi.nlm.nih.gov/39298586/, url:https\://pubmed.ncbi.nlm.nih.gov/40926810/]
+subset: DO_rare_slim
+xref: MIM:621707
+is_a: DOID:0050736 ! enfermedad autosómica dominante
+is_a: DOID:225 ! síndrome
+property_value: skos:exactMatch "MIM:621707" xsd:string
 
 [Term]
 id: DOID:0080000
@@ -40770,7 +41287,11 @@ is_a: DOID:13359 ! síndrome de Ehlers-Danlos
 id: DOID:0080731
 name: Síndrome de Ehlers-Danlos classic-like 1
 def: "Síndrome de Ehlers-Danlos que se caracteriza por piel hiperextensible, articulaciones hipermóviles y fragilidad tisular y que presenta una mutación heterocigota u omocigota en el gen de la tenascina-XB (TNXB) en el cromosoma 6p21." [url:https\://pubmed.ncbi.nlm.nih.gov/28306229/]
+xref: GARD:8507
+xref: MESH:C536193
 xref: MIM:606408
+xref: ORDO:230839
+xref: UMLS_CUI:C1848029
 is_a: DOID:0050737 ! enfermedad autosómica recesiva
 is_a: DOID:13359 ! síndrome de Ehlers-Danlos
 
@@ -40779,6 +41300,7 @@ id: DOID:0080732
 name: síndrome de Ehlers-Danlos clásico 2
 def: "Síndrome de Ehlers-Danlos que presenta una mutación homocigota o heterocigota compuesta en el gen AEBP1 del cromosoma 7p13 y que se caracteriza por laxitud articular y cutánea grave, osteoporosis que afecta a las caderas y la columna vertebral, osteoartritis, piel blanda redundante que puede ser acrogeria, retraso en la cicatrización de heridas con cicatrices atróficas anormales y luxaciones de hombro, cadera, rodilla y tobillo." [url:https\://pubmed.ncbi.nlm.nih.gov/28306229/]
 xref: MIM:618000
+xref: UMLS_CUI:C4693870
 is_a: DOID:0050737 ! enfermedad autosómica recesiva
 is_a: DOID:13359 ! síndrome de Ehlers-Danlos
 
@@ -60163,7 +60685,7 @@ is_a: DOID:1312 ! glomeruloesclerosis segmentaria focal
 [Term]
 id: DOID:0111131
 name: glomeruloesclerosis segmentaria focal 6
-def: "A focal segmental glomerulosclerosis that has_material_basis_in an autosomal recessive mutation of the MYO1E gene on chromosome 15q22.2." [url:https\://www.ncbi.nlm.nih.gov/pubmed/21756023]
+def: "A focal segmental glomerulosclerosis characterized by proteinuria, hematuria, hypoalbuminemia, and progressive renal failure and that has_material_basis_in an autosomal recessive mutation of the MYO1E gene on chromosome 15q22.2." [url:https\://www.ncbi.nlm.nih.gov/pubmed/21756023]
 xref: ICD10CM:N04.1
 xref: MIM:614131
 is_a: DOID:0050737 ! enfermedad autosómica recesiva
@@ -60172,7 +60694,7 @@ is_a: DOID:1312 ! glomeruloesclerosis segmentaria focal
 [Term]
 id: DOID:0111132
 name: glomeruloesclerosis segmentaria focal 7
-def: "A focal segmental glomerulosclerosis that has_material_basis_in an autosomal dominant mutation of the PAX2 gene on chromosome 10q24.31." [url:https\://www.ncbi.nlm.nih.gov/pubmed/24676634]
+def: "A focal segmental glomerulosclerosis characterized by significant proteinuria with or without features of nephrotic syndrome that has_material_basis_in an autosomal dominant mutation of the PAX2 gene on chromosome 10q24.31." [url:https\://www.ncbi.nlm.nih.gov/pubmed/24676634]
 xref: ICD10CM:N04.1
 xref: MIM:616002
 is_a: DOID:0050736 ! enfermedad autosómica dominante
@@ -62044,7 +62566,7 @@ is_a: DOID:0060170 ! epilepsia generalizada con convulsiones febriles
 [Term]
 id: DOID:0111294
 name: epilepsia generalizada con convulsiones febriles plus 2
-def: "A generalized epilepsy with febrile seizures plus that has_material_basis_in heterozygous mutation in SCN1A on chromosome 2q24.3." [url:https\://www.ncbi.nlm.nih.gov/pubmed/10742094]
+def: "A generalized epilepsy with febrile seizures characterized by the onset of seizures associated with fever in the first months or years of life and that has_material_basis_in heterozygous mutation in SCN1A on chromosome 2q24.3." [url:https\://www.ncbi.nlm.nih.gov/pubmed/10742094]
 synonym: "Epilepsia generalizada con convulsiones febriles más tipo 2" EXACT []
 xref: MIM:604403
 is_a: DOID:0060170 ! epilepsia generalizada con convulsiones febriles
@@ -62062,7 +62584,7 @@ is_a: DOID:0060170 ! epilepsia generalizada con convulsiones febriles
 [Term]
 id: DOID:0111296
 name: epilepsia generalizada con convulsiones febriles plus 10
-def: "A generalized epilepsy with febrile seizures plus that has_material_basis_in heterozygous mutation in HCN1 on chromosome 5p12." [url:https\://www.ncbi.nlm.nih.gov/pubmed/30351409]
+def: "A generalized epilepsy with febrile seizures characterized by variable types of seizures, including absence, tonic-clonic, febrile, focal, and eyelid myoclonia and that has_material_basis_in heterozygous mutation in HCN1 on chromosome 5p12." [url:https\://www.ncbi.nlm.nih.gov/pubmed/30351409]
 synonym: "Epilepsia generalizada con convulsiones febriles más 10" EXACT []
 synonym: "Epilepsia generalizada con convulsiones febriles más tipo 10" EXACT []
 xref: MIM:618482
@@ -62105,7 +62627,7 @@ is_a: DOID:0060170 ! epilepsia generalizada con convulsiones febriles
 [Term]
 id: DOID:0111301
 name: epilepsia generalizada con convulsiones febriles plus 9
-def: "A generalized epilepsy with febrile seizures plus that has_material_basis_in heterozygous mutation in STX1B on chromosome 16p11.2." [url:https\://www.ncbi.nlm.nih.gov/pubmed/25362483]
+def: "A generalized epilepsy with febrile seizures characterized by onset of febrile and/or afebrile seizures in early childhood, usually before age 3 years and that has_material_basis_in heterozygous mutation in STX1B on chromosome 16p11.2." [url:https\://www.ncbi.nlm.nih.gov/pubmed/25362483]
 synonym: "Epilepsia generalizada con convulsiones febriles más 9" EXACT []
 synonym: "Epilepsia generalizada con convulsiones febriles más tipo 9" EXACT []
 xref: MIM:616172
@@ -62114,7 +62636,7 @@ is_a: DOID:0060170 ! epilepsia generalizada con convulsiones febriles
 [Term]
 id: DOID:0111302
 name: epilepsia generalizada con convulsiones febriles plus 1
-def: "A generalized epilepsy with febrile seizures plus that has_material_basis_in heterozygous mutation in SCN1B on chromosome 19q13.11." [url:https\://www.ncbi.nlm.nih.gov/pubmed/9697698]
+def: "A generalized epilepsy with febrile seizures characterized by onset of seizures associated with fever in infancy or early childhood and that has_material_basis_in heterozygous mutation in SCN1B on chromosome 19q13.11." [url:https\://www.ncbi.nlm.nih.gov/pubmed/9697698]
 synonym: "Epilepsia generalizada con convulsiones febriles más 1" EXACT []
 synonym: "Epilepsia generalizada con convulsiones febriles más tipo 1" EXACT []
 xref: MIM:604233
@@ -78018,15 +78540,7 @@ xref: GARD:11998
 xref: ICD10CM:K90.0
 xref: ICD9CM:579.0
 xref: MESH:D002446
-xref: MIM:607202
-xref: MIM:609754
-xref: MIM:611598
-xref: MIM:612005
-xref: MIM:612006
-xref: MIM:612007
-xref: MIM:612008
-xref: MIM:612009
-xref: MIM:612011
+xref: MIM:PS212750
 xref: NCI:C26714
 xref: ORDO:555
 xref: SNOMEDCT_US_2025_09_01:197477005
@@ -96669,12 +97183,7 @@ subset: DO_rare_slim
 subset: NCIthesaurus
 xref: EFO:0004282
 xref: MESH:D017545
-xref: MIM:132900
-xref: MIM:607086
-xref: MIM:607087
-xref: MIM:611788
-xref: MIM:613780
-xref: MIM:615436
+xref: MIM:PS607086
 xref: NCI:C27001
 xref: ORDO:91387
 xref: SNOMEDCT_US_2025_09_01:155421001
@@ -119145,6 +119654,7 @@ property_value: skos:exactMatch "MIM:PS120435" xsd:string
 property_value: skos:exactMatch "NCI:C8494" xsd:string
 property_value: skos:exactMatch "ORDO:144" xsd:string
 property_value: skos:exactMatch "UMLS_CUI:C0009405" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4552100" xsd:string
 
 [Term]
 id: DOID:3890

@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: doid/releases/2026-10-29/subsets/NCIthesaurus.obo
-date: 29:10:2026 18:41
+data-version: doid/releases/2026-11-30/subsets/NCIthesaurus.obo
+date: 30:11:2026 17:42
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
 idspace: skos http://www.w3.org/2004/02/skos/core# 
@@ -3161,15 +3161,19 @@ name: umbilical hernia
 namespace: disease_ontology
 def: "A intestinal disease characterized by the protrusion by part of the intestine though an opening in the abdominal muscles." [url:http\://www.mayoclinic.org/diseases-conditions/umbilical-hernia/basics/definition/con-20025630, url:https\://en.wikipedia.org/wiki/Umbilical_hernia]
 subset: NCIthesaurus
-xref: ICD10CM:Q79.2
-xref: ICD9CM:756.72
-xref: MESH:D000099245
-xref: NCI:C98997
+xref: ICD10CM:K42
+xref: ICD9CM:553.1
+xref: MESH:D006554
+xref: NCI:C118375
 xref: SNOMEDCT_US_2025_09_01:49324006
-xref: SNOMEDCT_US_2025_09_01:5867007
-xref: UMLS_CUI:C0795690
-xref: UMLS_CUI:C1306503
+xref: UMLS_CUI:C0019322
 is_a: DOID:5295 ! intestinal disease
+property_value: skos:exactMatch "ICD10CM:K42" xsd:string
+property_value: skos:exactMatch "ICD9CM:553.1" xsd:string
+property_value: skos:exactMatch "MESH:D006554" xsd:string
+property_value: skos:exactMatch "NCI:C118375" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0019322" xsd:string
+property_value: skos:narrowMatch "ICD9CM:551.1" xsd:string
 creation_date: 2015-02-25T15:58:35Z
 
 [Term]
@@ -3209,20 +3213,24 @@ creation_date: 2015-02-25T17:47:25Z
 id: DOID:0060327
 name: omphalocele
 namespace: disease_ontology
-def: "A physical disorder characterized by a defect in the development of the abdominal wall muscles, resulting in the intestines, liver and other organs to remain outside of the abdomen in a sac." [url:http\://en.wikipedia.org/wiki/Omphalocele, url:http\://www.nlm.nih.gov/medlineplus/ency/article/000994.htm]
+def: "A physical disorder characterized by the herniation of membrane-covered internal organs into the open base of the umbilical cord." [url:http\://en.wikipedia.org/wiki/Omphalocele, url:http\://www.nlm.nih.gov/medlineplus/ency/article/000994.htm]
 subset: NCIthesaurus
 synonym: "exomphalos" EXACT []
 synonym: "omphalocoele" EXACT []
 xref: ICD10CM:Q79.2
 xref: ICD9CM:756.72
 xref: MESH:D000099245
-xref: MIM:164750
 xref: NCI:C98997
-xref: SNOMEDCT_US_2025_09_01:49324006
-xref: SNOMEDCT_US_2025_09_01:5867007
+xref: ORDO:660
+xref: SNOMEDCT_US_2026_09_01:18735004
 xref: UMLS_CUI:C0795690
-xref: UMLS_CUI:C1306503
 is_a: DOID:4 ! disease
+property_value: skos:exactMatch "ICD10CM:Q79.2" xsd:string
+property_value: skos:exactMatch "ICD9CM:756.72" xsd:string
+property_value: skos:exactMatch "MESH:D000099245" xsd:string
+property_value: skos:exactMatch "NCI:C98997" xsd:string
+property_value: skos:exactMatch "ORDO:660" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0795690" xsd:string
 creation_date: 2015-02-25T17:54:05Z
 
 [Term]
@@ -13111,15 +13119,7 @@ xref: GARD:11998
 xref: ICD10CM:K90.0
 xref: ICD9CM:579.0
 xref: MESH:D002446
-xref: MIM:607202
-xref: MIM:609754
-xref: MIM:611598
-xref: MIM:612005
-xref: MIM:612006
-xref: MIM:612007
-xref: MIM:612008
-xref: MIM:612009
-xref: MIM:612011
+xref: MIM:PS212750
 xref: NCI:C26714
 xref: ORDO:555
 xref: SNOMEDCT_US_2025_09_01:197477005
@@ -24265,12 +24265,7 @@ subset: DO_rare_slim
 subset: NCIthesaurus
 xref: EFO:0004282
 xref: MESH:D017545
-xref: MIM:132900
-xref: MIM:607086
-xref: MIM:607087
-xref: MIM:611788
-xref: MIM:613780
-xref: MIM:615436
+xref: MIM:PS607086
 xref: NCI:C27001
 xref: ORDO:91387
 xref: SNOMEDCT_US_2025_09_01:155421001
@@ -26499,6 +26494,7 @@ namespace: disease_ontology
 def: "An Ehlers-Danlos syndrome that is characterized by loose-jointedness and fragile, bruisable skin that heals with peculiar 'cigarette-paper' scars and that has_material_basis_in heterozygous mutation in the collagen alpha-1(V) gene (COL5A1) on chromosome 9q34." [url:https\://pubmed.ncbi.nlm.nih.gov/28306229/]
 comment: OMIM mapping confirmed by DO. [LS].
 subset: NCIthesaurus
+synonym: "EDSCL1" EXACT OMO:0003012 []
 synonym: "Ehlers-Danlos syndrome, type 1" EXACT []
 synonym: "type I Ehlers-Danlos syndrome" EXACT []
 xref: MESH:C536194
@@ -42151,6 +42147,7 @@ property_value: skos:exactMatch "MIM:PS120435" xsd:string
 property_value: skos:exactMatch "NCI:C8494" xsd:string
 property_value: skos:exactMatch "ORDO:144" xsd:string
 property_value: skos:exactMatch "UMLS_CUI:C0009405" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4552100" xsd:string
 
 [Term]
 id: DOID:3890

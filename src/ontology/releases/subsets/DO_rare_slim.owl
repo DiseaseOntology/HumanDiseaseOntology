@@ -11,7 +11,7 @@
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/doid/subsets/DO_rare_slim.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/doid/releases/2026-10-29/subsets/DO_rare_slim.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/doid/releases/2026-11-30/subsets/DO_rare_slim.owl"/>
     </owl:Ontology>
     
 
@@ -4402,35 +4402,41 @@
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0050661">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_4448"/>
-        <obo:IAO_0000115 xml:lang="en">A macular degeneration that it is characterized by the disruption of cells in a small area near the center of the retina, the macula and may cause progressive vision loss.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref>GARD:10120</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>GARD:182</oboInOwl:hasDbXref>
+        <obo:IAO_0000115 xml:lang="en">A macular degeneration characterized by round yellow deposits, usually at the center of the macula and containing lipofuscin, and variable, progressive, central vision loss.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0022762</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ICD10CM:H35.5</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>MESH:D057826</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:153700</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:153840</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:608161</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:616151</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:616152</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>ORDO:1243</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>ORDO:99000</oboInOwl:hasDbXref>
-        <oboInOwl:hasExactSynonym xml:lang="en">Best disease</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym xml:lang="en">Best macular dystrophy</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym xml:lang="en">juvenile-onset vitelliform macular dystrophy</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasDbXref>MIM:PS153840</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>NCI:C118788</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C0339510</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">VMD</oboInOwl:hasExactSynonym>
         <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
         <oboInOwl:id>DOID:0050661</oboInOwl:id>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
-        <rdfs:comment xml:lang="en">Xref MGI. OMIM mapping confirmed by DO. [SN].</rdfs:comment>
         <rdfs:label xml:lang="en">vitelliform macular dystrophy</rdfs:label>
+        <skos:broadMatch>ICD10CM:H35.5</skos:broadMatch>
+        <skos:exactMatch>GARD:0022762</skos:exactMatch>
+        <skos:exactMatch>MESH:D057826</skos:exactMatch>
+        <skos:exactMatch>MIM:PS153840</skos:exactMatch>
+        <skos:exactMatch>NCI:C118788</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C0339510</skos:exactMatch>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0050661"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget xml:lang="en">A macular degeneration that it is characterized by the disruption of cells in a small area near the center of the retina, the macula and may cause progressive vision loss.</owl:annotatedTarget>
+        <owl:annotatedTarget xml:lang="en">A macular degeneration characterized by round yellow deposits, usually at the center of the macula and containing lipofuscin, and variable, progressive, central vision loss.</owl:annotatedTarget>
         <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007637"/>
         <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007638"/>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
         <oboInOwl:hasDbXref>url:http://en.wikipedia.org/wiki/Vitelliform_macular_dystrophy</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>url:http://ghr.nlm.nih.gov/condition/vitelliform-macular-dystrophy</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://medlineplus.gov/genetics/condition/vitelliform-macular-dystrophy/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/23993198/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0050661"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">VMD</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
     </owl:Axiom>
     
 
@@ -21884,6 +21890,12 @@
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0060848"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">DEE9</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0060848"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
         <owl:annotatedTarget xml:lang="en">EFMR</owl:annotatedTarget>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
     </owl:Axiom>
@@ -21901,12 +21913,6 @@
         <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/20830798/</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>url:https://www.ncbi.nlm.nih.gov/pubmed/18469813</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>url:https://www.ncbi.nlm.nih.gov/pubmed/19752159</oboInOwl:hasDbXref>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0060848"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
-        <owl:annotatedTarget xml:lang="en">DEE9</owl:annotatedTarget>
-        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
     </owl:Axiom>
     
 
@@ -29255,19 +29261,32 @@
     <!-- http://purl.obolibrary.org/obo/DOID_0070339 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070339">
-        <obo:IAO_0000115 xml:lang="en">A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0060308"/>
+        <obo:IAO_0000115 xml:lang="en">An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia and developmental delay with subsequent impaired intellectual development and severe speech delay, delayed walking, epilepsy that is usually controlled by medication, and cerebellar hypoplasia or atrophy that has_material_basis_in homozygous or compound heterozygous mutation in the OXR1 gene on chromosome 8q23.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>ICD10CM:Q04.3</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>MIM:213000</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>ORDO:2246</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C5231391</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">CHEGDD</oboInOwl:hasExactSynonym>
         <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
         <oboInOwl:id>DOID:0070339</oboInOwl:id>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
-        <rdfs:label xml:lang="en">cerebellar hyplasia/atrophy, epilepsy, and global developmental delay</rdfs:label>
+        <rdfs:label xml:lang="en">cerebellar hypoplasia/atrophy, epilepsy, and global developmental delay</rdfs:label>
+        <skos:broadMatch>ICD10CM:Q04.3</skos:broadMatch>
+        <skos:exactMatch>MIM:213000</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C5231391</skos:exactMatch>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070339"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget xml:lang="en">A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus.</owl:annotatedTarget>
+        <owl:annotatedTarget xml:lang="en">An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia and developmental delay with subsequent impaired intellectual development and severe speech delay, delayed walking, epilepsy that is usually controlled by medication, and cerebellar hypoplasia or atrophy that has_material_basis_in homozygous or compound heterozygous mutation in the OXR1 gene on chromosome 8q23.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
         <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/31785787/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070339"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">CHEGDD</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
     </owl:Axiom>
     
 
@@ -37514,6 +37533,551 @@
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070854"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
         <owl:annotatedTarget xml:lang="en">MFANDO</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070855 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070855">
+        <obo:IAO_0000115 xml:lang="en">A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0001196</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>ORDO:2246</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>SNOMEDCT_US_2026_09_01:715436007</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C4275139</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070855</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:comment xml:lang="en">This disease has NOT been associated with the OXR1 gene and is not the same as DOID:0070339.</rdfs:comment>
+        <rdfs:label xml:lang="en">cerebellar hypoplasia-tapetoretinal degeneration syndrome</rdfs:label>
+        <skos:broadMatch>ICD10CM:Q04.3</skos:broadMatch>
+        <skos:exactMatch>GARD:0001196</skos:exactMatch>
+        <skos:exactMatch>ORDO:2246</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C4275139</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070855"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/1622524/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/2768782/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070856 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070856">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0050661"/>
+        <obo:IAO_0000115 xml:lang="en">A vitelliform macular dystrophy characterized by autosomal dominant inheritance and potentially normal electrooculography, even when severe loss of vision is present, but reliably identifiable macular dystrophy using fluorescein angiography that is not a result from mutation in the BEST1, PHRP2, IMPG1, or IMPG2 genes.</obo:IAO_0000115>
+        <oboInOwl:hasBroadSynonym xml:lang="en">atypical vitelliform macular dystrophy</oboInOwl:hasBroadSynonym>
+        <oboInOwl:hasDbXref>GARD:0010120</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:153840</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C4551953</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">VMD1</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070856</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">vitelliform macular dystrophy 1</rdfs:label>
+        <skos:broadMatch>MESH:C537832</skos:broadMatch>
+        <skos:broadMatch>UMLS_CUI:C1835178</skos:broadMatch>
+        <skos:exactMatch>GARD:0010120</skos:exactMatch>
+        <skos:exactMatch>MIM:153840</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C4551953</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070856"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A vitelliform macular dystrophy characterized by autosomal dominant inheritance and potentially normal electrooculography, even when severe loss of vision is present, but reliably identifiable macular dystrophy using fluorescein angiography that is not a result from mutation in the BEST1, PHRP2, IMPG1, or IMPG2 genes.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/23993198/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/9246008/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070856"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">VMD1</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070857 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070857">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0050661"/>
+        <obo:IAO_0000115 xml:lang="en">A vitelliform macular dystrophy that has_material_basis_in heterozygous mutation in the BEST1 gene, encoding bestrophin 1, on chromosome 11q12.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0000182</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:153700</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>ORDO:1243</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>SNOMEDCT_US_2026_09_01:763387005</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C2745945</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">BVMD</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">Best disease</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">Best macular dystrophy</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">Best vitelliform macular dystrophy</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">VMD2</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">early-onset vitelliform macular dystrophy</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">juvenile-onset vitelliform macular dystrophy</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasNarrowSynonym xml:lang="en">multifocal Best vitelliform macular dystrophy</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070857</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">vitelliform macular dystrophy 2</rdfs:label>
+        <skos:exactMatch>GARD:0000182</skos:exactMatch>
+        <skos:exactMatch>MIM:153700</skos:exactMatch>
+        <skos:exactMatch>ORDO:1243</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C2745945</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070857"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A vitelliform macular dystrophy that has_material_basis_in heterozygous mutation in the BEST1 gene, encoding bestrophin 1, on chromosome 11q12.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007637"/>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007646"/>
+        <oboInOwl:hasDbXref>url:https://eyewiki.org/Best_Disease_and_Bestrophinopathies</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://ncbi.nlm.nih.gov/books/NBK1167/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/1302019/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/2126969</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070857"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">BVMD</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070857"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">VMD2</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070858 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070858">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0050661"/>
+        <obo:IAO_0000115 xml:lang="en">A vitelliform macular dystrophy characterized by a solitary, oval, slightly elevated yellowish subretinal lesion of the fovea that has_material_basis_in heterozygous mutation in the PRPH2 gene on chromosome 6p21.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0025431</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:608161</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">VMD3</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070858</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">vitelliform macular dystrophy 3</rdfs:label>
+        <skos:exactMatch>GARD:0025431</skos:exactMatch>
+        <skos:exactMatch>MIM:608161</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070858"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A vitelliform macular dystrophy characterized by a solitary, oval, slightly elevated yellowish subretinal lesion of the fovea that has_material_basis_in heterozygous mutation in the PRPH2 gene on chromosome 6p21.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/11583679/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/21269699/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/9338584/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070858"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">VMD3</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070859 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070859">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0050661"/>
+        <obo:IAO_0000115 xml:lang="en">A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, small satellite drusen-like lesions in the foveal area, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculography that has_material_basis_in heterozygous, homozygous, or compound heterozygous mutation in the IMPG1 gene on chromosome 6q14.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0016064</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:616151</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C4015342</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">VMD4</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070859</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">vitelliform macular dystrophy 4</rdfs:label>
+        <skos:exactMatch>GARD:0016064</skos:exactMatch>
+        <skos:exactMatch>MIM:616151</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C4015342</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070859"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, small satellite drusen-like lesions in the foveal area, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculography that has_material_basis_in heterozygous, homozygous, or compound heterozygous mutation in the IMPG1 gene on chromosome 6q14.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/23993198/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/25085631/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/28644393/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070859"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">VMD4</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070860 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070860">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0050661"/>
+        <obo:IAO_0000115 xml:lang="en">A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculopathy that has_material_basis_in heterozygous mutation in the IMPG2 gene on chromosome 3q12.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0016065</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:616152</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C4015343</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">VMD5</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070860</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">vitelliform macular dystrophy 5</rdfs:label>
+        <skos:exactMatch>GARD:0016065</skos:exactMatch>
+        <skos:exactMatch>MIM:616152</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C4015343</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070860"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculopathy that has_material_basis_in heterozygous mutation in the IMPG2 gene on chromosome 3q12.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/25085631</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/28644393/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070860"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">VMD5</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070861 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070861">
+        <obo:IAO_0000115 xml:lang="en">A syndrome characterized by neonatal diabetes, pancreatic hypoplasia, intestinal atresia, and gallbladder aplasia or hypoplasia that has_material_basis_in homozygous or compound heterozygous mutation in the RFX6 gene on chromosome 6q22.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0005237</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:615710</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>ORDO:293864</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>SNOMEDCT_US_2026_09_01:773673002</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C2748662</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C4751130</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">MTCHRS</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:hasRelatedSynonym xml:lang="en">MRS</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:id>DOID:0070861</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">Mitchell-Riley syndrome</rdfs:label>
+        <skos:exactMatch>GARD:0005237</skos:exactMatch>
+        <skos:exactMatch>MIM:615710</skos:exactMatch>
+        <skos:exactMatch>ORDO:293864</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C2748662</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C4751130</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070861"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A syndrome characterized by neonatal diabetes, pancreatic hypoplasia, intestinal atresia, and gallbladder aplasia or hypoplasia that has_material_basis_in homozygous or compound heterozygous mutation in the RFX6 gene on chromosome 6q22.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/15592663/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/20148032/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/26264437/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070861"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">MTCHRS</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070861"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget xml:lang="en">MRS</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070862 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070862">
+        <obo:IAO_0000115 xml:lang="en">A syndrome characterized by impaired skeletal muscle development, usually resulting in hypotonia and secondary joint contractures, dysmorphic facial features and additional variable features including motor delay, speech delay, microcephaly, and impaired intellectual development that has_material_basis_in homozygous mutation in the FILIP1 gene on chromosome 6q14.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0027012</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:620775</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C5935643</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">NMDF</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070862</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">congenital neuromuscular disorder with dysmorphic facies</rdfs:label>
+        <skos:exactMatch>GARD:0027012</skos:exactMatch>
+        <skos:exactMatch>MIM:620775</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C5935643</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070862"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A syndrome characterized by impaired skeletal muscle development, usually resulting in hypotonia and secondary joint contractures, dysmorphic facial features and additional variable features including motor delay, speech delay, microcephaly, and impaired intellectual development that has_material_basis_in homozygous mutation in the FILIP1 gene on chromosome 6q14.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/36943452/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/37163662/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070862"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">NMDF</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070863 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070863">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0060308"/>
+        <obo:IAO_0000115 xml:lang="en">An autosomal recessive intellectual developmental disorder characterized by absent speech, impaired intellectual development, and autism that has_material_basis_in homozygous mutation in the KDM5A gene on chromosome 12p13.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MIM:620820</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C5935620</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">NEDEHC</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070863</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">El Hayek-Chahrour neurodevelopmental syndrome</rdfs:label>
+        <skos:exactMatch>MIM:620820</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C5935620</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070863"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">An autosomal recessive intellectual developmental disorder characterized by absent speech, impaired intellectual development, and autism that has_material_basis_in homozygous mutation in the KDM5A gene on chromosome 12p13.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/33350388/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070863"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">NEDEHC</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070864 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070864">
+        <obo:IAO_0000115 xml:lang="en">A nervous system disease characterized by episodes of neurologic dysfunction following treatment with specific medications or onset of acute illness that has_material_basis_in compound heterozygous mutation in the ABCB1 gene on chromosome 7q21.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MIM:620950</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C5975397</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">ENPAT</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070864</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">acute transient encephalopathy</rdfs:label>
+        <skos:exactMatch>MIM:620950</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C5975397</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070864"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A nervous system disease characterized by episodes of neurologic dysfunction following treatment with specific medications or onset of acute illness that has_material_basis_in compound heterozygous mutation in the ABCB1 gene on chromosome 7q21.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/32627353/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/32813957/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070864"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">ENPAT</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070865 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070865">
+        <obo:IAO_0000115 xml:lang="en">An immune system disease characterized by highly variable immunologic features with onset ranging from infancy to adulthood that has_material_basis_in homozygous mutation in the IRAK2 gene on chromosome 3p25.3.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MIM:621671</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">IDAAI</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070865</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency</rdfs:label>
+        <skos:exactMatch>MIM:621671</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070865"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">An immune system disease characterized by highly variable immunologic features with onset ranging from infancy to adulthood that has_material_basis_in homozygous mutation in the IRAK2 gene on chromosome 3p25.3.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/42168171/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070865"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">IDAAI</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070866 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070866">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0060307"/>
+        <obo:IAO_0000115 xml:lang="en">An autosomal dominant intellectual developmental disorder characterized by developmental delay of varying severity, mildly impaired intellectual development, seizures, and polymicrogyria on brain imaging that has_material_basis_in heterozygous mutation in the TCP1 gene on chromosome 6q25.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MIM:621021</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C5975535</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">IDDPMGS</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070866</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:comment xml:lang="en">Additional individuals with heterozygous variants in the TCP1 gene did not consistently show these features, suggesting a wide phenotypic range or variable penetrance.</rdfs:comment>
+        <rdfs:label xml:lang="en">intellectual developmental disorder with polymicrogyria and seizures</rdfs:label>
+        <skos:exactMatch>MIM:621021</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C5975535</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070866"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">An autosomal dominant intellectual developmental disorder characterized by developmental delay of varying severity, mildly impaired intellectual development, seizures, and polymicrogyria on brain imaging that has_material_basis_in heterozygous mutation in the TCP1 gene on chromosome 6q25.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/39480921/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070866"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">IDDPMGS</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070867 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070867">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_0060308"/>
+        <obo:IAO_0000115 xml:lang="en">An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia, early-onset seizures, and global developmental delay with motor delay, speech delay, and impaired intellectual development that has_material_basis_in homozygous or compound heterozygous mutations in the CRELD1 gene on chromosome 3p25.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MIM:620771</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C5935596</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">JELANS</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070867</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">Jeffries-Lakhani neurodevelopmental syndrome</rdfs:label>
+        <skos:exactMatch>MIM:620771</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C5935596</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070867"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia, early-onset seizures, and global developmental delay with motor delay, speech delay, and impaired intellectual development that has_material_basis_in homozygous or compound heterozygous mutations in the CRELD1 gene on chromosome 3p25.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/37947183/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070867"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">JELANS</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070869 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070869">
+        <obo:IAO_0000115 xml:lang="en">A syndrome characterized by variable clinical features of ventriculomegaly/hydrocephalus, midline brain anomalies, midline cleft lip/palate, cryptophthalmos/anophthalmia, postaxial polydactyly, and a wide first-toe gap that has_material_basis_in homozygous or compound heterozygous mutation in the CDK20 gene on chromosome 9q22.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MIM:621676</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">LMDCS</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070869</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">Lemire-Marshall-Drivas-Chitayat syndrome</rdfs:label>
+        <skos:exactMatch>MIM:621676</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070869"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A syndrome characterized by variable clinical features of ventriculomegaly/hydrocephalus, midline brain anomalies, midline cleft lip/palate, cryptophthalmos/anophthalmia, postaxial polydactyly, and a wide first-toe gap that has_material_basis_in homozygous or compound heterozygous mutation in the CDK20 gene on chromosome 9q22.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/42409022/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070869"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">LMDCS</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070870 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070870">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/DOID_4448"/>
+        <obo:IAO_0000115 xml:lang="en">A macular degeneration characterized by progressive reduced visual acuity and macular atrophy involving the fovea that has_material_basis_in homozygous mutation in the SAMD7 gene on chromosome 3q26.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>GARD:0027008</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:620762</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>UMLS_CUI:C5935594</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">MDCD</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070870</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">macular dystrophy with or without cone dysfunction</rdfs:label>
+        <skos:exactMatch>GARD:0027008</skos:exactMatch>
+        <skos:exactMatch>MIM:620762</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C5935594</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070870"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A macular degeneration characterized by progressive reduced visual acuity and macular atrophy involving the fovea that has_material_basis_in homozygous mutation in the SAMD7 gene on chromosome 3q26.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/38272031/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070870"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">MDCD</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/DOID_0070871 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/DOID_0070871">
+        <obo:IAO_0000115 xml:lang="en">A syndrome characterized by a highly variable phenotype, even among those with the same mutation, with onset of the most prominent features between birth and early childhood and including poor overall growth, short stature, recurrent infections due to immunodeficiency, immune dysregulation with autoimmune features, variable neurodevelopmental delay, dysmorphic facial features, skeletal abnormalities such as scoliosis, and structural midline brain defects that has_material_basis_in heterozygous mutation in the GNAI2 gene on chromosome 3p21.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>MIM:621707</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym xml:lang="en">MAGIS</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">midline malformations of the brain, anterior hypopituitarism, growth retardation, immunodeficiency/immunodysregulation, skeletal abnormalities syndrome</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>DOID:0070871</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
+        <rdfs:label xml:lang="en">MAGIS syndrome</rdfs:label>
+        <skos:exactMatch>MIM:621707</skos:exactMatch>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070871"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget xml:lang="en">A syndrome characterized by a highly variable phenotype, even among those with the same mutation, with onset of the most prominent features between birth and early childhood and including poor overall growth, short stature, recurrent infections due to immunodeficiency, immune dysregulation with autoimmune features, variable neurodevelopmental delay, dysmorphic facial features, skeletal abnormalities such as scoliosis, and structural midline brain defects that has_material_basis_in heterozygous mutation in the GNAI2 gene on chromosome 3p21.</owl:annotatedTarget>
+        <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007645"/>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/39298586/</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>url:https://pubmed.ncbi.nlm.nih.gov/40926810/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0070871"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">MAGIS</owl:annotatedTarget>
         <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
     </owl:Axiom>
     
@@ -70989,11 +71553,11 @@
         <oboInOwl:hasExactSynonym xml:lang="en">VMCKD</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym xml:lang="en">congenital nephrosis-cerebral ventriculomegaly syndrome</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym xml:lang="en">cystic kidney disease with ventriculomegaly</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym xml:lang="en">ventriculomegaly with cystic kidney disease</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">ventriculomegaly-cystic kidney disease</oboInOwl:hasExactSynonym>
         <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
         <oboInOwl:id>DOID:0111625</oboInOwl:id>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/doid#DO_rare_slim"/>
-        <rdfs:label xml:lang="en">ventriculomegaly - cystic kidney disease</rdfs:label>
+        <rdfs:label xml:lang="en">ventriculomegaly with cystic kidney disease</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_0111625"/>
@@ -82393,15 +82957,7 @@
         <oboInOwl:hasDbXref>ICD10CM:K90.0</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ICD9CM:579.0</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>MESH:D002446</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:607202</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:609754</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:611598</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:612005</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:612006</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:612007</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:612008</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:612009</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:612011</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:PS212750</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>NCI:C26714</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ORDO:555</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>SNOMEDCT_US_2025_09_01:197477005</oboInOwl:hasDbXref>
@@ -90883,12 +91439,7 @@
         <obo:IAO_0000115 xml:lang="en">An aortic aneurysm that is located_in the thoracic aorta.</obo:IAO_0000115>
         <oboInOwl:hasDbXref>EFO:0004282</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>MESH:D017545</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:132900</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:607086</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:607087</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:611788</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:613780</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MIM:615436</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>MIM:PS607086</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>NCI:C27001</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ORDO:91387</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>SNOMEDCT_US_2025_09_01:155421001</oboInOwl:hasDbXref>
@@ -100387,6 +100938,7 @@
         <oboInOwl:hasDbXref>SNOMEDCT_US_2025_09_01:28596004</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>UMLS_CUI:C0022596</oboInOwl:hasDbXref>
         <oboInOwl:hasExactSynonym xml:lang="en">Keratosis palmaris et plantaris</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym xml:lang="en">PPK</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym xml:lang="en">Palmoplantar Keratoderma</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym xml:lang="en">palmo-plantar keratodermas</oboInOwl:hasExactSynonym>
         <oboInOwl:hasOBONamespace>disease_ontology</oboInOwl:hasOBONamespace>
@@ -100400,6 +100952,12 @@
         <owl:annotatedTarget xml:lang="en">A keratosis characterized by abnormal thickening of the palms and the soles.</owl:annotatedTarget>
         <dc:type rdf:resource="http://purl.obolibrary.org/obo/ECO_0007638"/>
         <oboInOwl:hasDbXref>url:http://en.wikipedia.org/wiki/Palmoplantar_keratoderma</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_3390"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget xml:lang="en">PPK</owl:annotatedTarget>
+        <oboInOwl:hasSynonymType rdf:resource="http://purl.obolibrary.org/obo/OMO_0003012"/>
     </owl:Axiom>
     
 
@@ -101733,6 +102291,7 @@
         <skos:exactMatch>NCI:C8494</skos:exactMatch>
         <skos:exactMatch>ORDO:144</skos:exactMatch>
         <skos:exactMatch>UMLS_CUI:C0009405</skos:exactMatch>
+        <skos:exactMatch>UMLS_CUI:C4552100</skos:exactMatch>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/DOID_3883"/>

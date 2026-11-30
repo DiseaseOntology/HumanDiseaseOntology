@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: doid/releases/2026-10-29/subsets/DO_rare_slim.obo
-date: 29:10:2026 18:41
+data-version: doid/releases/2026-11-30/subsets/DO_rare_slim.obo
+date: 30:11:2026 17:42
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
 idspace: skos http://www.w3.org/2004/02/skos/core# 
@@ -2254,24 +2254,22 @@ xref: MIM:123790
 id: DOID:0050661
 name: vitelliform macular dystrophy
 namespace: disease_ontology
-def: "A macular degeneration that it is characterized by the disruption of cells in a small area near the center of the retina, the macula and may cause progressive vision loss." [url:http\://en.wikipedia.org/wiki/Vitelliform_macular_dystrophy, url:http\://ghr.nlm.nih.gov/condition/vitelliform-macular-dystrophy]
-comment: Xref MGI. OMIM mapping confirmed by DO. [SN].
+def: "A macular degeneration characterized by round yellow deposits, usually at the center of the macula and containing lipofuscin, and variable, progressive, central vision loss." [url:http\://en.wikipedia.org/wiki/Vitelliform_macular_dystrophy, url:https\://medlineplus.gov/genetics/condition/vitelliform-macular-dystrophy/, url:https\://pubmed.ncbi.nlm.nih.gov/23993198/]
 subset: DO_rare_slim
-synonym: "Best disease" EXACT []
-synonym: "Best macular dystrophy" EXACT []
-synonym: "juvenile-onset vitelliform macular dystrophy" EXACT []
-xref: GARD:10120
-xref: GARD:182
+synonym: "VMD" EXACT OMO:0003012 []
+xref: GARD:0022762
 xref: ICD10CM:H35.5
 xref: MESH:D057826
-xref: MIM:153700
-xref: MIM:153840
-xref: MIM:608161
-xref: MIM:616151
-xref: MIM:616152
-xref: ORDO:1243
-xref: ORDO:99000
+xref: MIM:PS153840
+xref: NCI:C118788
+xref: UMLS_CUI:C0339510
 is_a: DOID:4448 ! macular degeneration
+property_value: skos:broadMatch "ICD10CM:H35.5" xsd:string
+property_value: skos:exactMatch "GARD:0022762" xsd:string
+property_value: skos:exactMatch "MESH:D057826" xsd:string
+property_value: skos:exactMatch "MIM:PS153840" xsd:string
+property_value: skos:exactMatch "NCI:C118788" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0339510" xsd:string
 
 [Term]
 id: DOID:0050663
@@ -13970,12 +13968,18 @@ property_value: skos:exactMatch "MESH:C562568" xsd:string
 
 [Term]
 id: DOID:0070339
-name: cerebellar hyplasia/atrophy, epilepsy, and global developmental delay
+name: cerebellar hypoplasia/atrophy, epilepsy, and global developmental delay
 namespace: disease_ontology
-def: "A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus." [url:https\://pubmed.ncbi.nlm.nih.gov/31785787/]
+def: "An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia and developmental delay with subsequent impaired intellectual development and severe speech delay, delayed walking, epilepsy that is usually controlled by medication, and cerebellar hypoplasia or atrophy that has_material_basis_in homozygous or compound heterozygous mutation in the OXR1 gene on chromosome 8q23." [url:https\://pubmed.ncbi.nlm.nih.gov/31785787/]
 subset: DO_rare_slim
+synonym: "CHEGDD" EXACT OMO:0003012 []
+xref: ICD10CM:Q04.3
 xref: MIM:213000
-xref: ORDO:2246
+xref: UMLS_CUI:C5231391
+is_a: DOID:0060308 ! autosomal recessive intellectual developmental disorder
+property_value: skos:broadMatch "ICD10CM:Q04.3" xsd:string
+property_value: skos:exactMatch "MIM:213000" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5231391" xsd:string
 
 [Term]
 id: DOID:0070342
@@ -17755,6 +17759,240 @@ property_value: skos:exactMatch "GARD:0027196" xsd:string
 property_value: skos:exactMatch "MIM:620939" xsd:string
 property_value: skos:exactMatch "ORDO:675775" xsd:string
 property_value: skos:exactMatch "UMLS_CUI:C5975380" xsd:string
+
+[Term]
+id: DOID:0070855
+name: cerebellar hypoplasia-tapetoretinal degeneration syndrome
+namespace: disease_ontology
+def: "A syndrome with a cerebellar malformation as a major feature characterized by cerebellar hypoplasia, bilateral retinal pigmentary changes, intellectual disability that can range from mild to moderate and pronounced language development delay. It presents with early developmental delay, central and peripheral non-progressive visual impairment or asymptomatic retinal changes, hypotonia, non-progressive ataxia and nystagmus." [url:https\://pubmed.ncbi.nlm.nih.gov/1622524/, url:https\://pubmed.ncbi.nlm.nih.gov/2768782/]
+comment: This disease has NOT been associated with the OXR1 gene and is not the same as DOID:0070339.
+subset: DO_rare_slim
+xref: GARD:0001196
+xref: ORDO:2246
+xref: SNOMEDCT_US_2026_09_01:715436007
+xref: UMLS_CUI:C4275139
+property_value: skos:broadMatch "ICD10CM:Q04.3" xsd:string
+property_value: skos:exactMatch "GARD:0001196" xsd:string
+property_value: skos:exactMatch "ORDO:2246" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4275139" xsd:string
+
+[Term]
+id: DOID:0070856
+name: vitelliform macular dystrophy 1
+namespace: disease_ontology
+def: "A vitelliform macular dystrophy characterized by autosomal dominant inheritance and potentially normal electrooculography, even when severe loss of vision is present, but reliably identifiable macular dystrophy using fluorescein angiography that is not a result from mutation in the BEST1, PHRP2, IMPG1, or IMPG2 genes." [url:https\://pubmed.ncbi.nlm.nih.gov/23993198/, url:https\://pubmed.ncbi.nlm.nih.gov/9246008/]
+subset: DO_rare_slim
+synonym: "atypical vitelliform macular dystrophy" BROAD []
+synonym: "VMD1" EXACT OMO:0003012 []
+xref: GARD:0010120
+xref: MIM:153840
+xref: UMLS_CUI:C4551953
+is_a: DOID:0050661 ! vitelliform macular dystrophy
+property_value: skos:broadMatch "MESH:C537832" xsd:string
+property_value: skos:broadMatch "UMLS_CUI:C1835178" xsd:string
+property_value: skos:exactMatch "GARD:0010120" xsd:string
+property_value: skos:exactMatch "MIM:153840" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4551953" xsd:string
+
+[Term]
+id: DOID:0070857
+name: vitelliform macular dystrophy 2
+namespace: disease_ontology
+def: "A vitelliform macular dystrophy that has_material_basis_in heterozygous mutation in the BEST1 gene, encoding bestrophin 1, on chromosome 11q12." [url:https\://eyewiki.org/Best_Disease_and_Bestrophinopathies, url:https\://ncbi.nlm.nih.gov/books/NBK1167/, url:https\://pubmed.ncbi.nlm.nih.gov/1302019/, url:https\://pubmed.ncbi.nlm.nih.gov/2126969]
+subset: DO_rare_slim
+synonym: "Best disease" EXACT []
+synonym: "Best macular dystrophy" EXACT []
+synonym: "Best vitelliform macular dystrophy" EXACT []
+synonym: "BVMD" EXACT OMO:0003012 []
+synonym: "early-onset vitelliform macular dystrophy" EXACT []
+synonym: "juvenile-onset vitelliform macular dystrophy" EXACT []
+synonym: "multifocal Best vitelliform macular dystrophy" NARROW []
+synonym: "VMD2" EXACT OMO:0003012 []
+xref: GARD:0000182
+xref: MIM:153700
+xref: ORDO:1243
+xref: SNOMEDCT_US_2026_09_01:763387005
+xref: UMLS_CUI:C2745945
+is_a: DOID:0050661 ! vitelliform macular dystrophy
+property_value: skos:exactMatch "GARD:0000182" xsd:string
+property_value: skos:exactMatch "MIM:153700" xsd:string
+property_value: skos:exactMatch "ORDO:1243" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C2745945" xsd:string
+
+[Term]
+id: DOID:0070858
+name: vitelliform macular dystrophy 3
+namespace: disease_ontology
+def: "A vitelliform macular dystrophy characterized by a solitary, oval, slightly elevated yellowish subretinal lesion of the fovea that has_material_basis_in heterozygous mutation in the PRPH2 gene on chromosome 6p21." [url:https\://pubmed.ncbi.nlm.nih.gov/11583679/, url:https\://pubmed.ncbi.nlm.nih.gov/21269699/, url:https\://pubmed.ncbi.nlm.nih.gov/9338584/]
+subset: DO_rare_slim
+synonym: "VMD3" EXACT OMO:0003012 []
+xref: GARD:0025431
+xref: MIM:608161
+is_a: DOID:0050661 ! vitelliform macular dystrophy
+property_value: skos:exactMatch "GARD:0025431" xsd:string
+property_value: skos:exactMatch "MIM:608161" xsd:string
+
+[Term]
+id: DOID:0070859
+name: vitelliform macular dystrophy 4
+namespace: disease_ontology
+def: "A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, small satellite drusen-like lesions in the foveal area, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculography that has_material_basis_in heterozygous, homozygous, or compound heterozygous mutation in the IMPG1 gene on chromosome 6q14." [url:https\://pubmed.ncbi.nlm.nih.gov/23993198/, url:https\://pubmed.ncbi.nlm.nih.gov/25085631/, url:https\://pubmed.ncbi.nlm.nih.gov/28644393/]
+subset: DO_rare_slim
+synonym: "VMD4" EXACT OMO:0003012 []
+xref: GARD:0016064
+xref: MIM:616151
+xref: UMLS_CUI:C4015342
+is_a: DOID:0050661 ! vitelliform macular dystrophy
+property_value: skos:exactMatch "GARD:0016064" xsd:string
+property_value: skos:exactMatch "MIM:616151" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4015342" xsd:string
+
+[Term]
+id: DOID:0070860
+name: vitelliform macular dystrophy 5
+namespace: disease_ontology
+def: "A vitelliform macular dystrophy characterized by late-onset moderate visual impairment, preservation of retinal pigment epithelium (RPE) reflectivity, deposits above the RPE between the ellipsoid and outer segment interdigitation lines on spectral-domain optical coherence tomography, and normal or borderline results on electrooculopathy that has_material_basis_in heterozygous mutation in the IMPG2 gene on chromosome 3q12." [url:https\://pubmed.ncbi.nlm.nih.gov/25085631, url:https\://pubmed.ncbi.nlm.nih.gov/28644393/]
+subset: DO_rare_slim
+synonym: "VMD5" EXACT OMO:0003012 []
+xref: GARD:0016065
+xref: MIM:616152
+xref: UMLS_CUI:C4015343
+is_a: DOID:0050661 ! vitelliform macular dystrophy
+property_value: skos:exactMatch "GARD:0016065" xsd:string
+property_value: skos:exactMatch "MIM:616152" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4015343" xsd:string
+
+[Term]
+id: DOID:0070861
+name: Mitchell-Riley syndrome
+namespace: disease_ontology
+def: "A syndrome characterized by neonatal diabetes, pancreatic hypoplasia, intestinal atresia, and gallbladder aplasia or hypoplasia that has_material_basis_in homozygous or compound heterozygous mutation in the RFX6 gene on chromosome 6q22." [url:https\://pubmed.ncbi.nlm.nih.gov/15592663/, url:https\://pubmed.ncbi.nlm.nih.gov/20148032/, url:https\://pubmed.ncbi.nlm.nih.gov/26264437/]
+subset: DO_rare_slim
+synonym: "MRS" RELATED OMO:0003012 []
+synonym: "MTCHRS" EXACT OMO:0003012 []
+xref: GARD:0005237
+xref: MIM:615710
+xref: ORDO:293864
+xref: SNOMEDCT_US_2026_09_01:773673002
+xref: UMLS_CUI:C2748662
+xref: UMLS_CUI:C4751130
+property_value: skos:exactMatch "GARD:0005237" xsd:string
+property_value: skos:exactMatch "MIM:615710" xsd:string
+property_value: skos:exactMatch "ORDO:293864" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C2748662" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4751130" xsd:string
+
+[Term]
+id: DOID:0070862
+name: congenital neuromuscular disorder with dysmorphic facies
+namespace: disease_ontology
+def: "A syndrome characterized by impaired skeletal muscle development, usually resulting in hypotonia and secondary joint contractures, dysmorphic facial features and additional variable features including motor delay, speech delay, microcephaly, and impaired intellectual development that has_material_basis_in homozygous mutation in the FILIP1 gene on chromosome 6q14." [url:https\://pubmed.ncbi.nlm.nih.gov/36943452/, url:https\://pubmed.ncbi.nlm.nih.gov/37163662/]
+subset: DO_rare_slim
+synonym: "NMDF" EXACT OMO:0003012 []
+xref: GARD:0027012
+xref: MIM:620775
+xref: UMLS_CUI:C5935643
+property_value: skos:exactMatch "GARD:0027012" xsd:string
+property_value: skos:exactMatch "MIM:620775" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935643" xsd:string
+
+[Term]
+id: DOID:0070863
+name: El Hayek-Chahrour neurodevelopmental syndrome
+namespace: disease_ontology
+def: "An autosomal recessive intellectual developmental disorder characterized by absent speech, impaired intellectual development, and autism that has_material_basis_in homozygous mutation in the KDM5A gene on chromosome 12p13." [url:https\://pubmed.ncbi.nlm.nih.gov/33350388/]
+subset: DO_rare_slim
+synonym: "NEDEHC" EXACT OMO:0003012 []
+xref: MIM:620820
+xref: UMLS_CUI:C5935620
+is_a: DOID:0060308 ! autosomal recessive intellectual developmental disorder
+property_value: skos:exactMatch "MIM:620820" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935620" xsd:string
+
+[Term]
+id: DOID:0070864
+name: acute transient encephalopathy
+namespace: disease_ontology
+def: "A nervous system disease characterized by episodes of neurologic dysfunction following treatment with specific medications or onset of acute illness that has_material_basis_in compound heterozygous mutation in the ABCB1 gene on chromosome 7q21." [url:https\://pubmed.ncbi.nlm.nih.gov/32627353/, url:https\://pubmed.ncbi.nlm.nih.gov/32813957/]
+subset: DO_rare_slim
+synonym: "ENPAT" EXACT OMO:0003012 []
+xref: MIM:620950
+xref: UMLS_CUI:C5975397
+property_value: skos:exactMatch "MIM:620950" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5975397" xsd:string
+
+[Term]
+id: DOID:0070865
+name: immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency
+namespace: disease_ontology
+def: "An immune system disease characterized by highly variable immunologic features with onset ranging from infancy to adulthood that has_material_basis_in homozygous mutation in the IRAK2 gene on chromosome 3p25.3." [url:https\://pubmed.ncbi.nlm.nih.gov/42168171/]
+subset: DO_rare_slim
+synonym: "IDAAI" EXACT OMO:0003012 []
+xref: MIM:621671
+property_value: skos:exactMatch "MIM:621671" xsd:string
+
+[Term]
+id: DOID:0070866
+name: intellectual developmental disorder with polymicrogyria and seizures
+namespace: disease_ontology
+def: "An autosomal dominant intellectual developmental disorder characterized by developmental delay of varying severity, mildly impaired intellectual development, seizures, and polymicrogyria on brain imaging that has_material_basis_in heterozygous mutation in the TCP1 gene on chromosome 6q25." [url:https\://pubmed.ncbi.nlm.nih.gov/39480921/]
+comment: Additional individuals with heterozygous variants in the TCP1 gene did not consistently show these features, suggesting a wide phenotypic range or variable penetrance.
+subset: DO_rare_slim
+synonym: "IDDPMGS" EXACT OMO:0003012 []
+xref: MIM:621021
+xref: UMLS_CUI:C5975535
+is_a: DOID:0060307 ! autosomal dominant intellectual developmental disorder
+property_value: skos:exactMatch "MIM:621021" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5975535" xsd:string
+
+[Term]
+id: DOID:0070867
+name: Jeffries-Lakhani neurodevelopmental syndrome
+namespace: disease_ontology
+def: "An autosomal recessive intellectual developmental disorder characterized by infantile onset of hypotonia, early-onset seizures, and global developmental delay with motor delay, speech delay, and impaired intellectual development that has_material_basis_in homozygous or compound heterozygous mutations in the CRELD1 gene on chromosome 3p25." [url:https\://pubmed.ncbi.nlm.nih.gov/37947183/]
+subset: DO_rare_slim
+synonym: "JELANS" EXACT OMO:0003012 []
+xref: MIM:620771
+xref: UMLS_CUI:C5935596
+is_a: DOID:0060308 ! autosomal recessive intellectual developmental disorder
+property_value: skos:exactMatch "MIM:620771" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935596" xsd:string
+
+[Term]
+id: DOID:0070869
+name: Lemire-Marshall-Drivas-Chitayat syndrome
+namespace: disease_ontology
+def: "A syndrome characterized by variable clinical features of ventriculomegaly/hydrocephalus, midline brain anomalies, midline cleft lip/palate, cryptophthalmos/anophthalmia, postaxial polydactyly, and a wide first-toe gap that has_material_basis_in homozygous or compound heterozygous mutation in the CDK20 gene on chromosome 9q22." [url:https\://pubmed.ncbi.nlm.nih.gov/42409022/]
+subset: DO_rare_slim
+synonym: "LMDCS" EXACT OMO:0003012 []
+xref: MIM:621676
+property_value: skos:exactMatch "MIM:621676" xsd:string
+
+[Term]
+id: DOID:0070870
+name: macular dystrophy with or without cone dysfunction
+namespace: disease_ontology
+def: "A macular degeneration characterized by progressive reduced visual acuity and macular atrophy involving the fovea that has_material_basis_in homozygous mutation in the SAMD7 gene on chromosome 3q26." [url:https\://pubmed.ncbi.nlm.nih.gov/38272031/]
+subset: DO_rare_slim
+synonym: "MDCD" EXACT OMO:0003012 []
+xref: GARD:0027008
+xref: MIM:620762
+xref: UMLS_CUI:C5935594
+is_a: DOID:4448 ! macular degeneration
+property_value: skos:exactMatch "GARD:0027008" xsd:string
+property_value: skos:exactMatch "MIM:620762" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5935594" xsd:string
+
+[Term]
+id: DOID:0070871
+name: MAGIS syndrome
+namespace: disease_ontology
+def: "A syndrome characterized by a highly variable phenotype, even among those with the same mutation, with onset of the most prominent features between birth and early childhood and including poor overall growth, short stature, recurrent infections due to immunodeficiency, immune dysregulation with autoimmune features, variable neurodevelopmental delay, dysmorphic facial features, skeletal abnormalities such as scoliosis, and structural midline brain defects that has_material_basis_in heterozygous mutation in the GNAI2 gene on chromosome 3p21." [url:https\://pubmed.ncbi.nlm.nih.gov/39298586/, url:https\://pubmed.ncbi.nlm.nih.gov/40926810/]
+subset: DO_rare_slim
+synonym: "MAGIS" EXACT OMO:0003012 []
+synonym: "midline malformations of the brain, anterior hypopituitarism, growth retardation, immunodeficiency/immunodysregulation, skeletal abnormalities syndrome" EXACT []
+xref: MIM:621707
+property_value: skos:exactMatch "MIM:621707" xsd:string
 
 [Term]
 id: DOID:0080016
@@ -33042,13 +33280,13 @@ is_a: DOID:446 ! primary hyperaldosteronism
 
 [Term]
 id: DOID:0111625
-name: ventriculomegaly - cystic kidney disease
+name: ventriculomegaly with cystic kidney disease
 namespace: disease_ontology
 def: "A syndrome characterized by onset in utero of dilated cerebral ventricles and microscopic renal tubular cysts that has_material_basis_in homozygous or compound heterozygous mutation in the CRB2 gene on chromosome 9q33.3." [url:https\://www.ncbi.nlm.nih.gov/pubmed/2478019, url:https\://www.ncbi.nlm.nih.gov/pubmed/25557780]
 subset: DO_rare_slim
 synonym: "congenital nephrosis-cerebral ventriculomegaly syndrome" EXACT []
 synonym: "cystic kidney disease with ventriculomegaly" EXACT []
-synonym: "ventriculomegaly with cystic kidney disease" EXACT []
+synonym: "ventriculomegaly-cystic kidney disease" EXACT []
 synonym: "VMCKD" EXACT OMO:0003012 []
 xref: MESH:C565657
 xref: MIM:219730
@@ -38469,15 +38707,7 @@ xref: GARD:11998
 xref: ICD10CM:K90.0
 xref: ICD9CM:579.0
 xref: MESH:D002446
-xref: MIM:607202
-xref: MIM:609754
-xref: MIM:611598
-xref: MIM:612005
-xref: MIM:612006
-xref: MIM:612007
-xref: MIM:612008
-xref: MIM:612009
-xref: MIM:612011
+xref: MIM:PS212750
 xref: NCI:C26714
 xref: ORDO:555
 xref: SNOMEDCT_US_2025_09_01:197477005
@@ -43621,12 +43851,7 @@ subset: DO_rare_slim
 subset: NCIthesaurus
 xref: EFO:0004282
 xref: MESH:D017545
-xref: MIM:132900
-xref: MIM:607086
-xref: MIM:607087
-xref: MIM:611788
-xref: MIM:613780
-xref: MIM:615436
+xref: MIM:PS607086
 xref: NCI:C27001
 xref: ORDO:91387
 xref: SNOMEDCT_US_2025_09_01:155421001
@@ -49290,6 +49515,7 @@ subset: DO_rare_slim
 synonym: "Keratosis palmaris et plantaris" EXACT []
 synonym: "palmo-plantar keratodermas" EXACT []
 synonym: "Palmoplantar Keratoderma" EXACT []
+synonym: "PPK" EXACT OMO:0003012 []
 xref: GARD:8167
 xref: ICD10CM:L85.2
 xref: SNOMEDCT_US_2025_09_01:28596004
@@ -50139,6 +50365,7 @@ property_value: skos:exactMatch "MIM:PS120435" xsd:string
 property_value: skos:exactMatch "NCI:C8494" xsd:string
 property_value: skos:exactMatch "ORDO:144" xsd:string
 property_value: skos:exactMatch "UMLS_CUI:C0009405" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C4552100" xsd:string
 
 [Term]
 id: DOID:3890

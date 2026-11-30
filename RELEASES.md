@@ -16,6 +16,28 @@
 
 ## 2026 Releases
 
+### [v2026-11-30](https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/v2026-11-30)
+
+This release of the Human Disease Ontology includes 12,468 disease classes, 10,198 with textual definitions (81.8%). Translation files include 11,812 labels, 11,456 synonyms, and 6,567 definitions in Spanish.
+
+## Summary of changes
+_\*\*See also attached term-changes file_
+
+Newly added diseases include acute transient encephalopathy; cerebellar hypoplasia-tapetoretinal degeneration syndrome; congenital neuromuscular disorder with dysmorphic facies; El Hayek-Chahrour neurodevelopmental syndrome; immune dysregulation with autoimmunity, autoinflammation, and immunodeficiency; intellectual developmental disorder with polymicrogyria and seizures; Jeffries-Lakhani neurodevelopmental syndrome; Karayol-Borroto-Haghshenas neurodevelopmental syndrome; Lemire-Marshall-Drivas-Chitayat syndrome; macular dystrophy with or without cone dysfunction; MAGIS syndrome; Mitchell-Riley syndrome; and odontoonychodermal dysplasia.
+
+Diseases with added subtypes include Ehlers-Danlos syndrome, ectodermal dysplasia, familial thoracic aortic aneurysm, focal segmental glomerulosclerosis, frontotemporal dementia and/or amyotrophic lateral sclerosis, generalized epilepsy with febrile seizures plus, hypogonadotropic hypogonadism, pontocerebellar hypoplasia, progressive myoclonus epilepsy, spermatogenic failure, and vitelliform macular dystrophy.
+
+Revised dieseases include omphalocele, umbilical hernia, celiac disease; cerebellar hypoplasia/atrophy, epilepsy, and global developmental delay; thoracic aortic aneurysm; and ventriculomegaly with cystic kidney disease.
+
+**Full Changelog**: https://github.com/DiseaseOntology/HumanDiseaseOntology/compare/v2026-10-29...v2026-11-30
+
+|  | OWL | OBO | JSON |
+| --- | --- | --- | --- |
+| Disease Ontology | [doid.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid.owl) | [doid.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid.obo) | [doid.json](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid.json) |
+| Human DO | [HumanDO.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/HumanDO.owl) | [HumanDO.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/HumanDO.obo) | |
+| DO Non-Classified | [doid-non-classified.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid-non-classified.owl) | [doid-non-classified.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid-non-classified.obo) | [doid-non-classified.json](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid-non-classified.json) |
+| DO Merged | [doid-merged.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid-merged.owl) | [doid-merged.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-11-30/src/ontology/doid-merged.obo) | |
+
 ### [v2026-10-29](https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/v2026-10-29)
 
 This release of the Human Disease Ontology includes 12,419 disease classes, 10,149 with textual definitions (81.7%). Translation files include 11,812 labels, 11,456 synonyms, and 6,567 definitions in Spanish.

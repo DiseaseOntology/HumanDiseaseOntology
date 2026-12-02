@@ -171,6 +171,8 @@ disdriv_import.owl: build/disdriv.owl | build/disdriv.version build/last
 	@$(ROBOT) remove \
 	 --input $< \
 	 --select "owl:deprecated='true'^^xsd:boolean" \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$|)
 
 symp: symp_import.owl
@@ -182,6 +184,8 @@ symp_import.owl: build/symp.owl | build/symp.version build/last
 	 --select "owl:deprecated='true'^^xsd:boolean" \
 	remove \
 	 --select object-properties \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$|)
 
 trans: trans_import.owl
@@ -193,6 +197,8 @@ trans_import.owl: build/trans.owl | build/trans.version build/last
 	 --select "owl:deprecated='true'^^xsd:boolean" \
 	remove \
 	 --select object-properties \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$|)
 
 
@@ -237,6 +243,8 @@ cl_import.owl: build/cl.owl cl_terms.txt | annotations.txt build/cl.version \
 	 --select complement \
 	 --select annotation-properties \
 	 --term-file annotations.txt \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 # NOTE: Unlike other imports, build drops intermediate ECO classes
@@ -256,6 +264,8 @@ eco_import.owl: build/eco.owl eco_terms.txt | annotations.txt build/eco.version 
 	 --term-file annotations.txt \
 	 --term IAO:0000115 \
 	 --term oboInOwl:hasDbXref \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 foodon: foodon_import.owl
@@ -281,6 +291,8 @@ foodon_import.owl: build/foodon.owl foodon_terms.txt | annotations.txt \
 	 --select complement \
 	 --select annotation-properties \
 	 --term-file annotations.txt \
+	remove \
+	 --term "owl:Thing" \
 	query \
 	 --update $(SRC_DIR)/sparql/build/remove_non_en_labels.ru \
 	$(call annotate_import,$@,$(word 2,$|))
@@ -302,6 +314,8 @@ geno_import.owl: build/geno.owl geno_terms.txt | annotations.txt \
 	remove \
 	 --term oboInOwl:ObsoleteClass \
 	 --select "self descendants" \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 go: go_import.owl
@@ -320,6 +334,8 @@ go_import.owl: build/go.owl go_terms.txt | annotations.txt build/go.version \
 	 --term-file annotations.txt \
 	 --select complement \
 	 --select annotation-properties \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 # The HP module is a subset of the Phenotypic abnormality branch
@@ -350,6 +366,8 @@ hp_import.owl: build/hp.owl hp_terms.txt exclude-hp.txt | annotations.txt \
 	 --term rdfs:label \
 	 --axioms annotation \
 	 --trim false \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 mp: mp_import.owl
@@ -368,6 +386,8 @@ mp_import.owl: build/mp.owl mp_terms.txt | annotations.txt build/mp.version \
 	 --term-file annotations.txt \
 	 --select complement \
 	 --select annotation-properties \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 # WARNING: NCBITaxon is BIG! This will take time.
@@ -390,6 +410,8 @@ ncbitaxon_import.owl: build/ncbitaxon.owl.gz ncbitaxon_terms.txt | \
 	 --term rdfs:label \
 	 --axioms annotation \
 	 --trim false \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 ro: ro_import.owl
@@ -405,6 +427,8 @@ ro_import.owl: build/ro.owl ro_terms.txt | annotations.txt build/ro.version \
 	 --select complement \
 	 --select annotation-properties \
 	 --term-file annotations.txt \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 # The SO import contains only the sequence_variant branch plus a few terms
@@ -421,6 +445,8 @@ so_import.owl: build/so_feature.owl build/so_variant.owl | annotations.txt \
 	 --select complement \
 	 --select annotation-properties \
 	 --term-file annotations.txt \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 uberon: uberon_import.owl
@@ -446,6 +472,8 @@ uberon_import.owl: build/uberon.owl uberon_terms.txt build/uberon_rm_label.txt \
 	 --term rdfs:label \
 	 --axioms annotation \
 	 --trim false \
+	remove \
+	 --term "owl:Thing" \
 	$(call annotate_import,$@,$(word 2,$|))
 
 
@@ -460,8 +488,6 @@ build/so_feature.owl: build/so.owl so_terms.txt
 	 --input $< \
 	 --method mireot \
 	 --lower-terms $(word 2,$^) \
-	remove \
-	 --term owl:Thing \
 	collapse \
 	 --precious-terms $(word 2,$^) \
 	 --output $@

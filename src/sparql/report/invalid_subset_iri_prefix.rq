@@ -1,0 +1,12 @@
+# Returns entities with inSubset properties that have an incorrect IRI prefix
+# (all subsets should start with the doid# prefix)
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX oboInOwl: <http://www.geneontology.org/formats/oboInOwl#>
+
+SELECT DISTINCT ?entity ?property ?value
+WHERE {
+    VALUES ?property { oboInOwl:inSubset }
+    ?entity ?property ?value .
+    FILTER(!STRSTARTS(str(?value), "http://purl.obolibrary.org/obo/doid#"))
+}
+ORDER BY ?entity

@@ -2,7 +2,7 @@
   "graphs" : [ {
     "id" : "http://purl.obolibrary.org/obo/doid/subsets/DO_cancer_slim.json",
     "meta" : {
-      "version" : "http://purl.obolibrary.org/obo/doid/releases/2026-11-30/subsets/DO_cancer_slim.json"
+      "version" : "http://purl.obolibrary.org/obo/doid/releases/2026-12-22/subsets/DO_cancer_slim.json"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/DOID_0001816",
@@ -4162,7 +4162,7 @@
           "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
           "val" : "ICD10CM:C71.9"
         }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
           "val" : "ICDO:9385/3"
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
@@ -4656,22 +4656,57 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/DOID_0080880",
-      "lbl" : "diffuse glioma, H3 G34 mutant",
+      "lbl" : "diffuse hemispheric glioma, H3 G34-mutant",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A histone mutated tumor that has_material_basis_in mutations in codon 34 of the H3 histone family 3A protein.",
-          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/30358620/" ]
+          "val" : "A histone mutated tumor that has_material_basis_in mutations in the H3-3A gene, encoding H3.3 histone A, that change the glycine at codon 35, corresponding to amino acid 34 of the mature H3.3 protein, to arginine or valine.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/30358620/", "url:https://pubmed.ncbi.nlm.nih.gov/34519829/", "url:https://pubmed.ncbi.nlm.nih.gov/40402198/", "url:https://pubmed.ncbi.nlm.nih.gov/40813437/" ],
+          "meta" : {
+            "basicPropertyValues" : [ {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            } ]
+          }
         },
         "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_cancer_slim", "http://purl.obolibrary.org/obo/doid#NCIthesaurus" ],
+        "synonyms" : [ {
+          "pred" : "hasExactSynonym",
+          "val" : "DHG, H3 G34-mutant"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "H3 G34-mutant DHG"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "H3 G34-mutant diffuse hemispheric glioma"
+        }, {
+          "pred" : "hasExactSynonym",
+          "val" : "diffuse glioma, H3 G34 mutant"
+        } ],
         "xrefs" : [ {
           "val" : "ICDO:9385/3"
         }, {
           "val" : "NCI:C185371"
+        }, {
+          "val" : "ORDO:715950"
+        }, {
+          "val" : "UMLS_CUI:C5669880"
         } ],
         "basicPropertyValues" : [ {
           "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
           "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#broadMatch",
+          "val" : "ICDO:9385/3"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "NCI:C185371"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ORDO:715950"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C5669880"
         } ]
       }
     }, {

@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: doid/releases/2026-11-30/subsets/DO_cancer_slim.obo
-date: 30:11:2026 17:42
+data-version: doid/releases/2026-12-22/subsets/DO_cancer_slim.obo
+date: 22:12:2026 16:45
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
 idspace: skos http://www.w3.org/2004/02/skos/core# 
@@ -1621,7 +1621,7 @@ xref: ORDO:723358
 xref: UMLS_CUI:C5669877
 is_a: DOID:3070 ! high grade glioma
 property_value: skos:broadMatch "ICD10CM:C71.9" xsd:string
-property_value: skos:exactMatch "ICDO:9385/3" xsd:string
+property_value: skos:broadMatch "ICDO:9385/3" xsd:string
 property_value: skos:exactMatch "NCI:C185368" xsd:string
 property_value: skos:exactMatch "ORDO:723358" xsd:string
 property_value: skos:exactMatch "UMLS_CUI:C5669877" xsd:string
@@ -1885,14 +1885,24 @@ is_a: DOID:3070 ! high grade glioma
 
 [Term]
 id: DOID:0080880
-name: diffuse glioma, H3 G34 mutant
+name: diffuse hemispheric glioma, H3 G34-mutant
 namespace: disease_ontology
-def: "A histone mutated tumor that has_material_basis_in mutations in codon 34 of the H3 histone family 3A protein." [url:https\://pubmed.ncbi.nlm.nih.gov/30358620/]
+def: "A histone mutated tumor that has_material_basis_in mutations in the H3-3A gene, encoding H3.3 histone A, that change the glycine at codon 35, corresponding to amino acid 34 of the mature H3.3 protein, to arginine or valine." [url:https\://pubmed.ncbi.nlm.nih.gov/30358620/, url:https\://pubmed.ncbi.nlm.nih.gov/34519829/, url:https\://pubmed.ncbi.nlm.nih.gov/40402198/, url:https\://pubmed.ncbi.nlm.nih.gov/40813437/]
 subset: DO_cancer_slim
 subset: NCIthesaurus
+synonym: "DHG, H3 G34-mutant" EXACT []
+synonym: "diffuse glioma, H3 G34 mutant" EXACT []
+synonym: "H3 G34-mutant DHG" EXACT []
+synonym: "H3 G34-mutant diffuse hemispheric glioma" EXACT []
 xref: ICDO:9385/3
 xref: NCI:C185371
+xref: ORDO:715950
+xref: UMLS_CUI:C5669880
 is_a: DOID:0080879 ! histone mutated tumor
+property_value: skos:broadMatch "ICDO:9385/3" xsd:string
+property_value: skos:exactMatch "NCI:C185371" xsd:string
+property_value: skos:exactMatch "ORDO:715950" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C5669880" xsd:string
 
 [Term]
 id: DOID:0080882

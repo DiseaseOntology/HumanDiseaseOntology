@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: doid/releases/2026-11-30/subsets/DO_infectious_disease_slim.obo
-date: 30:11:2026 17:43
+data-version: doid/releases/2026-12-22/subsets/DO_infectious_disease_slim.obo
+date: 22:12:2026 16:45
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
 idspace: skos http://www.w3.org/2004/02/skos/core# 
@@ -3302,15 +3302,20 @@ property_value: skos:exactMatch "UMLS_CUI:C0030372" xsd:string
 
 [Term]
 id: DOID:11379
-name: gnathomiasis
+name: gnathostomiasis
 namespace: disease_ontology
-def: "A parasitic helminthiasis infectious disease that involves parasitic infection due to migrating immature worms of Gnathostoma spinigerum or Gnathostoma hispidum, which occurs by eating undercooked fish or poultry containing third-stage larvae, or by drinking water containing infective second-stage larvae in Cyclops. Migration in the subcutaneous tissues causes intermittent, migratory, painful, pruritic swellings (cutaneous larva migrans). Migration to other tissues (visceral larva migrans), result in cough, hematuria, and ocular involvement, with the most serious manifestations eosinophilic meningitis with myeloencephalitis." [url:http\://www.dpd.cdc.gov/dpdx/HTML/Gnathostomiasis.htm]
+def: "A parasitic helminthiasis infectious disease that involves infection by migrating immature worms of the genus Gnathostoma. Infection usually occurs through consumption of raw or undercooked meat from second intermediate hosts (e.g., fish, amphibians) or paratenic hosts (e.g., snakes, birds) infected with advanced third-stage larvae. Other suspected routes of infection include drinking water with infected freshwater copepods from the family Cyclopidae, handling infected meat with bare hands, and placental transmission. Clinical manifestations resulting from migration vary, with the most common being intermittent migratory swellings in the subcutaneous tissues which can be erythematous, pruritic, and/or painful and may recur over months or years. Migration in deeper tissues, including the central nervous system, pulmonary, gastrointestinal, genitourinary, auricular, or ocular tissue, may also occur." [url:https\://pubmed.ncbi.nlm.nih.gov/42536675/, url:https\://www.cdc.gov/dpdx/gnathostomiasis/index.html]
 subset: DO_infectious_disease_slim
 subset: DO_rare_slim
 subset: NCIthesaurus
-synonym: "Gnathostomiasis" EXACT []
+synonym: "cutaneous gnathostomiasis" NARROW []
+synonym: "gnathomiasis" EXACT []
 synonym: "Infectious Disease by Gnathostoma" EXACT []
-xref: GARD:9286
+synonym: "larva migrans profundus" NARROW []
+synonym: "neurognathostomiasis" NARROW []
+synonym: "ocular gnathostomiasis" NARROW []
+synonym: "visceral gnathostomiasis" NARROW []
+xref: GARD:0009286
 xref: ICD10CM:B83.1
 xref: ICD9CM:128.1
 xref: MESH:D058429
@@ -3318,6 +3323,12 @@ xref: NCI:C128395
 xref: SNOMEDCT_US_2025_09_01:44086001
 xref: UMLS_CUI:C0018013
 is_a: DOID:883 ! parasitic helminthiasis infectious disease
+property_value: skos:exactMatch "GARD:0009286" xsd:string
+property_value: skos:exactMatch "ICD10CM:B83.1" xsd:string
+property_value: skos:exactMatch "ICD9CM:128.1" xsd:string
+property_value: skos:exactMatch "MESH:D058429" xsd:string
+property_value: skos:exactMatch "NCI:C128395" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0018013" xsd:string
 
 [Term]
 id: DOID:11405
@@ -4012,20 +4023,30 @@ is_a: DOID:1003 ! pelvic inflammatory disease
 id: DOID:12662
 name: paracoccidioidomycosis
 namespace: disease_ontology
-def: "A primary systemic mycosis that results_in systemic fungal infection located_in mucosa, located_in lymph nodes, located_in bone, located_in skin or located_in lungs, has_material_basis_in Paracoccidioides brasiliensis." [url:http\://www.mycology.adelaide.edu.au/Mycoses/Dimorphic_systemic/Paracoccidioidomycosis/]
+def: "A primary systemic mycosis that results_in systemic fungal infection located_in mucosa, located_in lymph nodes, located_in bone, located_in skin or located_in lungs, has_material_basis_in Paracoccidioides brasiliensis, Paracoccidioides lutzii, Paracoccidioides americana, Paracoccidioides restrepiensis, or Paracoccidioides venezuelensis." [url:https\://mycology.adelaide.edu.au/mycoses/dimorphic-systemic-mycoses#paracoccidioidomycosis, url:https\://pubmed.ncbi.nlm.nih.gov/32325168/, url:https\://pubmed.ncbi.nlm.nih.gov/34934463/, url:https\://pubmed.ncbi.nlm.nih.gov/36294662/, url:https\://www.ncbi.nlm.nih.gov/books/NBK563188/]
+comment: The classification and nomenclature of Paracoccidioides species was clarified around 2023 after a prolonged period of confusion. Alternate species and disease names may appear in historical literature in reference to this disease. Of note, various species referred to as Paracoccidioides brasiliensis complex are now considered distinct (P. brasiliensis, P. americana, P. restrepiensis, P. venezuelensis) and P. cerebriformis is now considered a synonym for P. brasiliensis.
 subset: DO_infectious_disease_slim
 subset: DO_rare_slim
 subset: NCIthesaurus
 synonym: "Mucocutaneous-lymphangitic paracoccidioidomycosis" EXACT []
 synonym: "paracoccidioidal mycosis" EXACT []
+synonym: "PCM" EXACT OMO:0003012 []
 xref: GARD:7323
 xref: ICD10CM:B41
 xref: ICD9CM:116.1
 xref: MESH:D010229
 xref: NCI:C34891
+xref: ORDO:73260
 xref: SNOMEDCT_US_2025_09_01:59925007
 xref: UMLS_CUI:C0030409
 is_a: DOID:0050292 ! primary systemic mycosis
+property_value: skos:exactMatch "GARD:7323" xsd:string
+property_value: skos:exactMatch "ICD10CM:B41" xsd:string
+property_value: skos:exactMatch "ICD9CM:116.1" xsd:string
+property_value: skos:exactMatch "MESH:D010229" xsd:string
+property_value: skos:exactMatch "NCI:C34891" xsd:string
+property_value: skos:exactMatch "ORDO:73260" xsd:string
+property_value: skos:exactMatch "UMLS_CUI:C0030409" xsd:string
 
 [Term]
 id: DOID:12663

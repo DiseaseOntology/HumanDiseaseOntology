@@ -2,7 +2,7 @@
   "graphs" : [ {
     "id" : "http://purl.obolibrary.org/obo/doid/subsets/DO_infectious_disease_slim.json",
     "meta" : {
-      "version" : "http://purl.obolibrary.org/obo/doid/releases/2026-11-30/subsets/DO_infectious_disease_slim.json"
+      "version" : "http://purl.obolibrary.org/obo/doid/releases/2026-12-22/subsets/DO_infectious_disease_slim.json"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/DOID_0040083",
@@ -8065,12 +8065,12 @@
       }
     }, {
       "id" : "http://purl.obolibrary.org/obo/DOID_11379",
-      "lbl" : "gnathomiasis",
+      "lbl" : "gnathostomiasis",
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A parasitic helminthiasis infectious disease that involves parasitic infection due to migrating immature worms of Gnathostoma spinigerum or Gnathostoma hispidum, which occurs by eating undercooked fish or poultry containing third-stage larvae, or by drinking water containing infective second-stage larvae in Cyclops. Migration in the subcutaneous tissues causes intermittent, migratory, painful, pruritic swellings (cutaneous larva migrans). Migration to other tissues (visceral larva migrans), result in cough, hematuria, and ocular involvement, with the most serious manifestations eosinophilic meningitis with myeloencephalitis.",
-          "xrefs" : [ "url:http://www.dpd.cdc.gov/dpdx/HTML/Gnathostomiasis.htm" ],
+          "val" : "A parasitic helminthiasis infectious disease that involves infection by migrating immature worms of the genus Gnathostoma. Infection usually occurs through consumption of raw or undercooked meat from second intermediate hosts (e.g., fish, amphibians) or paratenic hosts (e.g., snakes, birds) infected with advanced third-stage larvae. Other suspected routes of infection include drinking water with infected freshwater copepods from the family Cyclopidae, handling infected meat with bare hands, and placental transmission. Clinical manifestations resulting from migration vary, with the most common being intermittent migratory swellings in the subcutaneous tissues which can be erythematous, pruritic, and/or painful and may recur over months or years. Migration in deeper tissues, including the central nervous system, pulmonary, gastrointestinal, genitourinary, auricular, or ocular tissue, may also occur.",
+          "xrefs" : [ "url:https://pubmed.ncbi.nlm.nih.gov/42536675/", "url:https://www.cdc.gov/dpdx/gnathostomiasis/index.html" ],
           "meta" : {
             "basicPropertyValues" : [ {
               "pred" : "http://purl.org/dc/elements/1.1/type",
@@ -8081,13 +8081,28 @@
         "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_infectious_disease_slim", "http://purl.obolibrary.org/obo/doid#DO_rare_slim", "http://purl.obolibrary.org/obo/doid#NCIthesaurus" ],
         "synonyms" : [ {
           "pred" : "hasExactSynonym",
-          "val" : "Gnathostomiasis"
+          "val" : "Infectious Disease by Gnathostoma"
         }, {
           "pred" : "hasExactSynonym",
-          "val" : "Infectious Disease by Gnathostoma"
+          "val" : "gnathomiasis"
+        }, {
+          "pred" : "hasNarrowSynonym",
+          "val" : "cutaneous gnathostomiasis"
+        }, {
+          "pred" : "hasNarrowSynonym",
+          "val" : "larva migrans profundus"
+        }, {
+          "pred" : "hasNarrowSynonym",
+          "val" : "neurognathostomiasis"
+        }, {
+          "pred" : "hasNarrowSynonym",
+          "val" : "ocular gnathostomiasis"
+        }, {
+          "pred" : "hasNarrowSynonym",
+          "val" : "visceral gnathostomiasis"
         } ],
         "xrefs" : [ {
-          "val" : "GARD:9286"
+          "val" : "GARD:0009286"
         }, {
           "val" : "ICD10CM:B83.1"
         }, {
@@ -8104,6 +8119,24 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
           "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:0009286"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ICD10CM:B83.1"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ICD9CM:128.1"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MESH:D058429"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "NCI:C128395"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C0018013"
         } ]
       }
     }, {
@@ -9749,19 +9782,30 @@
       "type" : "CLASS",
       "meta" : {
         "definition" : {
-          "val" : "A primary systemic mycosis that results_in systemic fungal infection located_in mucosa, located_in lymph nodes, located_in bone, located_in skin or located_in lungs, has_material_basis_in Paracoccidioides brasiliensis.",
-          "xrefs" : [ "url:http://www.mycology.adelaide.edu.au/Mycoses/Dimorphic_systemic/Paracoccidioidomycosis/" ],
+          "val" : "A primary systemic mycosis that results_in systemic fungal infection located_in mucosa, located_in lymph nodes, located_in bone, located_in skin or located_in lungs, has_material_basis_in Paracoccidioides brasiliensis, Paracoccidioides lutzii, Paracoccidioides americana, Paracoccidioides restrepiensis, or Paracoccidioides venezuelensis.",
+          "xrefs" : [ "url:https://mycology.adelaide.edu.au/mycoses/dimorphic-systemic-mycoses#paracoccidioidomycosis", "url:https://pubmed.ncbi.nlm.nih.gov/32325168/", "url:https://pubmed.ncbi.nlm.nih.gov/34934463/", "url:https://pubmed.ncbi.nlm.nih.gov/36294662/", "url:https://www.ncbi.nlm.nih.gov/books/NBK563188/" ],
           "meta" : {
             "basicPropertyValues" : [ {
               "pred" : "http://purl.org/dc/elements/1.1/type",
               "val" : "http://purl.obolibrary.org/obo/ECO_0007637"
+            }, {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007645"
+            }, {
+              "pred" : "http://purl.org/dc/elements/1.1/type",
+              "val" : "http://purl.obolibrary.org/obo/ECO_0007646"
             } ]
           }
         },
+        "comments" : [ "The classification and nomenclature of Paracoccidioides species was clarified around 2023 after a prolonged period of confusion. Alternate species and disease names may appear in historical literature in reference to this disease. Of note, various species referred to as Paracoccidioides brasiliensis complex are now considered distinct (P. brasiliensis, P. americana, P. restrepiensis, P. venezuelensis) and P. cerebriformis is now considered a synonym for P. brasiliensis." ],
         "subsets" : [ "http://purl.obolibrary.org/obo/doid#DO_infectious_disease_slim", "http://purl.obolibrary.org/obo/doid#DO_rare_slim", "http://purl.obolibrary.org/obo/doid#NCIthesaurus" ],
         "synonyms" : [ {
           "pred" : "hasExactSynonym",
           "val" : "Mucocutaneous-lymphangitic paracoccidioidomycosis"
+        }, {
+          "synonymType" : "http://purl.obolibrary.org/obo/OMO_0003012",
+          "pred" : "hasExactSynonym",
+          "val" : "PCM"
         }, {
           "pred" : "hasExactSynonym",
           "val" : "paracoccidioidal mycosis"
@@ -9777,6 +9821,8 @@
         }, {
           "val" : "NCI:C34891"
         }, {
+          "val" : "ORDO:73260"
+        }, {
           "val" : "SNOMEDCT_US_2025_09_01:59925007"
         }, {
           "val" : "UMLS_CUI:C0030409"
@@ -9784,6 +9830,27 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.geneontology.org/formats/oboInOwl#hasOBONamespace",
           "val" : "disease_ontology"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "GARD:7323"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ICD10CM:B41"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ICD9CM:116.1"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "MESH:D010229"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "NCI:C34891"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "ORDO:73260"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#exactMatch",
+          "val" : "UMLS_CUI:C0030409"
         } ]
       }
     }, {

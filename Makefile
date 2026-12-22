@@ -176,7 +176,6 @@ build/doid/edit-reasoned.owl: $(EDIT) $(BUILD_CATALOG) | check_robot
 	 --create-new-ontology false \
 	 --annotate-inferred-axioms false \
 	 --exclude-duplicate-axioms true \
-	 --equivalent-classes-allowed "asserted-only" \
 	 --output $@
 	@echo -e "\n## Reasoning completed successfully!"
 

@@ -58,8 +58,14 @@ FORCE:
 clean:
 	rm -rf build
 
-build build/update build/reports build/reports/temp build/translations:
+build build/doid build/update build/reports build/reports/temp build/translations:
 	mkdir -p $@
+
+# catalog in same location as doid-edit.owl derivatives required for local imports
+#  -> without it, reasoning and reports (import labels missing) are incomplete
+BUILD_CATALOG := build/doid/catalog-v001.xml
+$(BUILD_CATALOG): src/ontology/catalog-v001.xml | build/doid
+	@sed 's|uri="|uri="../../src/ontology/|' $< > $@
 
 # ----------------------------------------
 # ROBOT
@@ -162,9 +168,9 @@ build/reports/report-obo.tsv: $(EDIT) | check_robot build/reports
 	 --output $@
 
 # Simple reasoning test
-reason: build/doid-edit-reasoned.owl
+reason: build/doid/edit-reasoned.owl
 
-build/doid-edit-reasoned.owl: $(EDIT) | check_robot build
+build/doid/edit-reasoned.owl: $(EDIT) $(BUILD_CATALOG) | check_robot
 	@$(ROBOT) reason \
 	 --input $< \
 	 --create-new-ontology false \
@@ -219,7 +225,7 @@ build/reports/quarterly_test.csv: $(EDIT) | check_robot build/reports/temp
 diff: build/reports/diff-ci.tsv
 
 # Get the last release of doid-merged.owl (only if newer available)
-build/doid-merged-last.version: FORCE | build
+build/doid/merged-last.version: FORCE | build/doid
 	@LATEST=$$(curl -sL "http://purl.obolibrary.org/obo/doid/doid-merged.owl" | \
 				sed -n '/owl:versionIRI/p;/owl:versionIRI/q' | \
 				sed -E 's/.*"([^"]+)".*/\1/') ; \
@@ -232,19 +238,19 @@ build/doid-merged-last.version: FORCE | build
 		echo $${LATEST} > $@ ; \
 	 fi
 
-build/doid-merged-last.owl: build/doid-merged-last.version
+build/doid/merged-last.owl: build/doid/merged-last.version
 	@echo "Downloading latest doid-merged.owl as $@..."
 	@curl -sL http://purl.obolibrary.org/obo/doid/doid-merged.owl -o $@
 
 # CI diff excludes 'has major susceptibility factor' relations
-build/doid-merged-last-no-msf.owl: build/doid-merged-last.owl | check_robot
+build/doid/merged-last-no-msf.owl: build/doid/merged-last.owl | check_robot
 	@$(ROBOT) remove \
 	 --input $< \
 	 --term "RO:0004005" \
 	 --output $@
 
-build/reports/diff-ci.tsv: build/doid-merged-last-no-msf.owl \
-	build/doid-edit-reasoned.owl | check_robot
+build/reports/diff-ci.tsv: build/doid/merged-last-no-msf.owl \
+	build/doid/edit-reasoned.owl | check_robot
 	@$(ROBOT) export \
 	 --input $< \
 	 --header "ID|owl:deprecated|LABEL|SYNONYMS|IAO:0000115|SubClass Of [ID NAMED]|Equivalent Class|SubClass Of [ANON]|oboInOwl:hasDbXref|skos:exactMatch|skos:closeMatch|skos:broadMatch|skos:narrowMatch|skos:relatedMatch|oboInOwl:hasAlternativeId|oboInOwl:inSubset" \
@@ -316,7 +322,7 @@ update_slims: $(SUB_ADD) $(SUB_AUTO)
 # so far only DO_infectious_disease_slim needs a reasoned doid-edit but it's
 #	easier to keep one rule for all slim templates at the moment; may change
 #	this if multiple slims don't need reasoned file.
-build/update/%-template.tsv: build/doid-edit-reasoned.owl \
+build/update/%-template.tsv: build/doid/edit-reasoned.owl \
  src/sparql/update/subsets/%.rq | check_robot build/update
 	@echo "CHECKING $* subset for missing classes..."
 	@$(ROBOT) query \
@@ -525,24 +531,12 @@ build/update/omim-susc-invert.owl: $(EDIT) src/ontology/imports/omim_susc_import
 	query \
 	 --query $(word 3,$^) $@
 
-EDIT_EXT := build/doid-edit-extended.owl
-$(EDIT_EXT): $(EDIT) build/update/omim-susc-invert.owl | check_robot
+EDIT_EXT := build/doid/edit-extended.owl
+$(EDIT_EXT): $(EDIT) build/update/omim-susc-invert.owl $(BUILD_CATALOG) | check_robot
 	@$(ROBOT) merge \
 	 --input $< \
 	 --input $(word 2,$^) \
 	 --collapse-import-closure false \
-	 --output $@
-
-# ----------------------------------------
-# PRE-REASON
-# ----------------------------------------
-
-build/doid-precursor.owl: $(EDIT_EXT) | check_robot
-	@$(ROBOT) reason \
-	 --input $< \
-	 --create-new-ontology false \
-	 --annotate-inferred-axioms false \
-	 --exclude-duplicate-axioms true \
 	 --output $@
 
 # ----------------------------------------
@@ -552,8 +546,7 @@ build/doid-precursor.owl: $(EDIT_EXT) | check_robot
 .PHONY: rel_test
 rel_test: ci_test build/reports/diff-release.tsv
 
-build/reports/diff-release.tsv: build/doid-merged-last.owl \
- build/doid-precursor.owl | check_robot build/reports
+build/reports/diff-release.tsv: build/doid/merged-last.owl $(DO).owl | check_robot build/reports
 	@$(ROBOT) export \
 	 --input $< \
 	 --header "ID|owl:deprecated|LABEL|SYNONYMS|IAO:0000115|SubClass Of [ID NAMED]|Equivalent Class|SubClass Of [ANON]|oboInOwl:hasDbXref|skos:exactMatch|skos:closeMatch|skos:broadMatch|skos:narrowMatch|skos:relatedMatch|oboInOwl:hasAlternativeId|oboInOwl:inSubset" \
@@ -614,10 +607,13 @@ endef
 .PHONY: primary
 primary: $(DO).owl $(DO).obo $(DO).json
 
-$(DO).owl: build/doid-precursor.owl src/sparql/build/add_en_tag.ru | \
- check_robot rel_test
-	@$(ROBOT) query \
+$(DO).owl: $(EDIT_EXT) src/sparql/build/add_en_tag.ru $(BUILD_CATALOG) | check_robot ci_test
+	@$(ROBOT) reason \
 	 --input $< \
+	 --create-new-ontology false \
+	 --annotate-inferred-axioms false \
+	 --exclude-duplicate-axioms true \
+	query \
 	 --update $(word 2,$^) \
 	annotate \
 	 --version-iri "$(RELEASE_PREFIX)$(notdir $@)" \
@@ -922,7 +918,7 @@ QUERIES := $(wildcard src/sparql/build/*-report.rq)
 # target names for previous release reports
 LAST_REPORTS := $(foreach Q,$(QUERIES), build/reports/$(basename $(notdir $(Q)))-last.tsv)
 last-reports: $(LAST_REPORTS)
-build/reports/%-last.tsv: src/sparql/build/%.rq build/doid-merged-last.owl | check_robot build/reports
+build/reports/%-last.tsv: src/sparql/build/%.rq build/doid/merged-last.owl | check_robot build/reports
 	@echo "Counting: $(notdir $(basename $@))"
 	@$(ROBOT) query \
 	 --input $(word 2,$^) \
@@ -962,7 +958,7 @@ build/reports/branch-count.tsv: $(branch_reports)
 
 
 # the following targets are used to build a smaller diff with only removed axioms to review
-build/robot.diff: build/doid-merged-last.owl $(DM).owl | check_robot
+build/robot.diff: build/doid/merged-last.owl $(DM).owl | check_robot
 	@echo "Comparing axioms in previous release to current release"
 	@$(ROBOT) diff \
 	 --left $< \

@@ -16,6 +16,43 @@
 
 ## 2026 Releases
 
+### [v2026-12-22](https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/v2026-12-22)
+
+This release of the Human Disease Ontology includes 12,480 disease classes, 10,210 with textual definitions (81.8%). Translation files include 11,812 labels, 11,456 synonyms, and 6,567 definitions in Spanish.
+
+This release also includes significant updates to support the classification of ciliopathies (DOID:0060340), including terms from the newly imported Mammalian Phenotype Ontology and Gene Ontology, and lays the foundation to support classification of additional diseases by fine-grained (cell, cell process, or protein) dysfunction (i.e. by mechanism).
+
+## Summary of changes
+_\*\*See the attached term-changes file for a complete list of diseases changed_
+
+Disease newly added or with expanded subtypes include:
+- early-onset progressive encephalopathy with brain edema and/or leukoencephalopathy (https://github.com/DiseaseOntology/HumanDiseaseOntology/issues/1648)
+- syndromic X-linked intellectual disability
+- hyper IgE syndrome
+- episodic kinesigenic dyskinesia
+- spermatogenic failure
+
+<br>
+
+Revised diseases include:
+- diffuse hemispheric glioma, H3 G34-mutant (https://github.com/DiseaseOntology/HumanDiseaseOntology/issues/1642)
+- syndromic X-linked intellectual developmental disorder, Snijders Blok type (https://github.com/DiseaseOntology/HumanDiseaseOntology/issues/1647)
+- spondyloepiphyseal dysplasia with congenital joint dislocations & progressive pseudorheumatoid arthropathy of childhood (https://github.com/DiseaseOntology/HumanDiseaseOntology/issues/1650)
+- gnathostomiasis (https://github.com/DiseaseOntology/HumanDiseaseOntology/issues/1646)
+- keratosis pilaris atrophicans & subtypes
+- paracoccidioidomycosis
+_... and more._
+
+
+**Full Changelog**: https://github.com/DiseaseOntology/HumanDiseaseOntology/compare/v2026-11-30...v2026-12-22
+
+|  | OWL | OBO | JSON |
+| --- | --- | --- | --- |
+| Disease Ontology | [doid.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid.owl) | [doid.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid.obo) | [doid.json](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid.json) |
+| Human DO | [HumanDO.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/HumanDO.owl) | [HumanDO.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/HumanDO.obo) | |
+| DO Non-Classified | [doid-non-classified.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid-non-classified.owl) | [doid-non-classified.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid-non-classified.obo) | [doid-non-classified.json](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid-non-classified.json) |
+| DO Merged | [doid-merged.owl](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid-merged.owl) | [doid-merged.obo](https://raw.githubusercontent.com/DiseaseOntology/HumanDiseaseOntology/v2026-12-22/src/ontology/doid-merged.obo) | |
+
 ### [v2026-11-30](https://github.com/DiseaseOntology/HumanDiseaseOntology/tree/v2026-11-30)
 
 This release of the Human Disease Ontology includes 12,468 disease classes, 10,198 with textual definitions (81.8%). Translation files include 11,812 labels, 11,456 synonyms, and 6,567 definitions in Spanish.
